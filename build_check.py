@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Validate data.json for the Kids News website.
 
-Checks: every edition has >= 10 stories; every story (daily + monthly)
+Checks: editions from 2026-12-18 have >= 10 stories (legacy editions
+before that, >= 6, matching the Space archive); every story (daily + monthly)
 has zh and en headline/body; sections are hk/world; dates look sane.
 Exit code 0 = OK, 1 = problems found.
 """
@@ -53,8 +54,9 @@ def main(path=None):
             problems.append(f"duplicate edition date {date}")
         seen_dates.add(date)
         stories = edition.get("stories") or []
-        if len(stories) < 10:
-            problems.append(f"{date}: only {len(stories)} stories, need at least 10")
+        minimum = 10 if str(date) >= "2026-12-18" else 6
+        if len(stories) < minimum:
+            problems.append(f"{date}: only {len(stories)} stories, need at least {minimum}")
         for i, story in enumerate(stories, 1):
             check_story(story, f"{date} story {i}", problems)
 

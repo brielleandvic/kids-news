@@ -178,6 +178,56 @@ function storyCard(story, opts = {}) {
   return card;
 }
 
+function monthlyRow(story, rank) {
+  const row = document.createElement("details");
+  row.className = "monthly-row";
+  const summary = document.createElement("summary");
+  summary.className = "monthly-summary";
+  let thumb = "";
+  if (story.imageUrl) {
+    thumb = `<img class="monthly-thumb" src="${esc(story.imageUrl)}" alt="" loading="lazy">`;
+  } else {
+    thumb = `<span class="monthly-thumb monthly-thumb-text">${esc(text(story.topicText) || text(story.headline))}</span>`;
+  }
+  summary.innerHTML =
+    `<span class="rank-badge">#${rank}</span>${thumb}` +
+    `<span class="monthly-headline">${esc(text(story.headline))}</span>` +
+    (story.date ? `<span class="story-date">${esc(story.date)}</span>` : "");
+  row.appendChild(summary);
+
+  const detail = document.createElement("div");
+  detail.className = "monthly-detail";
+  let html = "";
+  if (text(story.imageCaption)) html += `<p class="monthly-caption">${esc(text(story.imageCaption))}</p>`;
+  html += `<p class="body">${esc(text(story.body))}</p>`;
+  detail.innerHTML = html;
+  const foot = document.createElement("div");
+  foot.className = "card-foot";
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "listen-btn";
+  btn.innerHTML = `${SPEAKER_SVG}<span class="listen-label">${esc(UI[lang].listen)}</span>`;
+  btn.addEventListener("click", () => speak(story, btn));
+  foot.appendChild(btn);
+  if (story.sourceUrl) {
+    const a = document.createElement("a");
+    a.className = "source-link";
+    a.href = story.sourceUrl;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    a.textContent = `${UI[lang].source}：${story.sourceName || ""}`;
+    foot.appendChild(a);
+  } else if (story.sourceName) {
+    const s = document.createElement("span");
+    s.className = "source-link";
+    s.textContent = `${UI[lang].source}：${story.sourceName}`;
+    foot.appendChild(s);
+  }
+  detail.appendChild(foot);
+  row.appendChild(detail);
+  return row;
+}
+
 function editionsSorted() {
   return [...(data.editions || [])].sort((a, b) => b.date.localeCompare(a.date));
 }
@@ -244,7 +294,7 @@ function render() {
   if (!items.length) {
     mBox.innerHTML = `<p class="empty-note">${esc(ui.monthlyEmpty)}</p>`;
   } else {
-    items.forEach((s, i) => mBox.appendChild(storyCard(s, { rank: i + 1, showDate: true })));
+    items.forEach((s, i) => mBox.appendChild(monthlyRow(s, i + 1)));
   }
 }
 
