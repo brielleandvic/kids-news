@@ -142,3 +142,5 @@ figcaption{clear:both}
 .card-body h3{margin-top:2px}
 #monthly-heading{scroll-margin-top:70px}
 #lead{scroll-margin-top:70px}
+
+.speaker-banner{max-width:1080px;margin:10px auto 0;padding:12px 16px;background:#fff3cd;color:#5c4300;border:2px solid #f5b301;border-radius:14px;font-weight:800;font-size:1.05rem;text-align:center;box-sizing:border-box;width:calc(100% - 24px)}

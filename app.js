@@ -3,28 +3,30 @@
 const UI = {
   zh: {
     title: "小朋友新聞台",
-    subtitle: "每日香港同世界新聞，簡單易明",
+    subtitle: "每日香港和世界新聞，簡單易懂",
+    speakerBanner: "🔊 聽新聞前，請先打開喇叭，關閉靜音，調高音量",
     date: "日期",
     hk: "香港新聞",
     world: "世界新聞",
-    monthly: "每月十大新聞", jumpToday: "📰 今日新聞", jumpMonthly: "🏆 每月10大新聞",
+    monthly: "每月十大新聞", jumpToday: "📰 今天新聞", jumpMonthly: "🏆 每月10大新聞",
     listen: "聽新聞",
     stop: "停止",
     source: "新聞來源",
     footer: "小朋友新聞台 Kids News · 新聞內容附來源連結",
     loading: "載入中…",
-    loadError: "暫時載入唔到新聞，請稍後再試。",
-    noCantonese: "呢部裝置冇廣東話聲音，所以唔會用普通話代替讀出。",
-    noEnglish: "呢部裝置冇英文聲音，暫時讀唔到。",
+    loadError: "暫時未能載入新聞，請稍後再試。",
+    noCantonese: "這部裝置沒有廣東話聲音，所以不會用普通話代替讀出。",
+    noEnglish: "這部裝置沒有英文聲音，暫時未能讀出。",
     editionMeta: (hk, world) => `香港 ${hk} 則 · 世界 ${world} 則`,
     monthlyMeta: (month) => `${month} · 暫定排名`,
     monthlyEmpty: "每月十大新聞準備中。",
-    prev: "上一日",
-    next: "下一日"
+    prev: "前一天",
+    next: "後一天"
   },
   en: {
     title: "Kids News",
     subtitle: "Daily Hong Kong and world news, made simple",
+    speakerBanner: "🔊 Turn on your speaker and turn off silent mode before listening",
     date: "Date",
     hk: "Hong Kong News",
     world: "World News",
@@ -238,6 +240,7 @@ function render() {
   document.title = lang === "zh" ? "小朋友新聞台 Kids News" : "Kids News 小朋友新聞台";
   $("site-title").textContent = ui.title;
   $("site-subtitle").textContent = ui.subtitle;
+  $("speaker-banner").textContent = ui.speakerBanner;
   $("date-label-text").textContent = ui.date;
   $("hk-heading").textContent = ui.hk;
   $("world-heading").textContent = ui.world;
