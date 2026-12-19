@@ -4,7 +4,7 @@ const UI = {
   zh: {
     title: "小朋友新聞台",
     subtitle: "每日香港和世界新聞，簡單易懂",
-    speakerBanner: "🔊 聽新聞前，請先打開喇叭，關閉靜音，調高音量",
+    speakerBanner: "🔊 聽新聞前，請先打開喇叭，關閉靜音",
     date: "日期",
     hk: "香港新聞",
     world: "世界新聞",
@@ -51,6 +51,8 @@ let lang = localStorage.getItem("kidsNewsLang") === "en" ? "en" : "zh";
 let data = null;
 let selectedDate = null;
 let speakingBtn = null;
+let speechToken = 0;
+let speechTimer = null;
 
 const $ = (id) => document.getElementById(id);
 
@@ -74,6 +76,8 @@ function showToast(msg) {
 }
 
 function stopSpeech() {
+  speechToken += 1;
+  if (speechTimer) { clearTimeout(speechTimer); speechTimer = null; }
   if ("speechSynthesis" in window) speechSynthesis.cancel();
   if (speakingBtn) {
     speakingBtn.classList.remove("playing");
@@ -106,15 +110,33 @@ function speak(story, btn) {
     showToast(lang === "zh" ? UI.zh.noCantonese : UI.en.noEnglish);
     return;
   }
-  const u = new SpeechSynthesisUtterance(`${text(story.headline)}。${text(story.body)}`);
-  u.voice = voice;
-  u.lang = lang === "zh" ? "zh-HK" : voice.lang;
-  u.rate = 0.9;
-  u.onend = u.onerror = () => { if (speakingBtn === btn) stopSpeech(); };
+  // Read the headline, pause, then read the body sentence by sentence
+  // with a short pause between sentences so it does not run together.
+  const headlinePause = lang === "en" ? 1000 : 800;
+  const sentencePause = lang === "en" ? 600 : 450;
+  const sentences = (text(story.body).match(/[^.!?。！？]+[.!?。！？]*/g) || [])
+    .map((s) => s.trim()).filter(Boolean);
+  const parts = [text(story.headline), ...sentences].filter(Boolean);
   speakingBtn = btn;
   btn.classList.add("playing");
   btn.querySelector(".listen-label").textContent = UI[lang].stop;
-  speechSynthesis.speak(u);
+  const token = speechToken;
+  const speakPart = (i) => {
+    if (token !== speechToken || speakingBtn !== btn) return;
+    if (i >= parts.length) { stopSpeech(); return; }
+    const u = new SpeechSynthesisUtterance(parts[i]);
+    u.voice = voice;
+    u.lang = lang === "zh" ? "zh-HK" : voice.lang;
+    u.rate = lang === "en" ? 0.8 : 0.9;
+    u.onend = () => {
+      if (token !== speechToken || speakingBtn !== btn) return;
+      const pause = i === 0 ? headlinePause : sentencePause;
+      speechTimer = setTimeout(() => { speechTimer = null; speakPart(i + 1); }, pause);
+    };
+    u.onerror = () => { if (token === speechToken && speakingBtn === btn) stopSpeech(); };
+    speechSynthesis.speak(u);
+  };
+  speakPart(0);
 }
 
 const SPEAKER_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>';
