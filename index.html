@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小朋友新聞台 Kids News</title>
+<meta name="description" content="小朋友新聞台 Kids News — 每日香港同世界新聞，簡單易明。Daily Hong Kong and world news for kids, in Chinese and English.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#ffd93d"/><circle cx="32" cy="32" r="22" fill="#4ea8ff"/><path d="M14 38c6-8 12-4 18-8s12-2 18 4c-4 8-11 12-18 12S18 44 14 38z" fill="#7ed957"/><circle cx="24" cy="24" r="4" fill="#fff"/><circle cx="42" cy="20" r="3" fill="#fff"/></svg>
+      <div>
+        <h1 id="site-title">小朋友新聞台</h1>
+        <p id="site-subtitle">每日香港同世界新聞，簡單易明</p>
+      </div>
+    </div>
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button type="button" id="lang-zh" class="lang-btn">中文</button>
+      <button type="button" id="lang-en" class="lang-btn">English</button>
+    </div>
+  </div>
+</header>
+
+<main class="page">
+  <section class="toolbar" aria-label="Date">
+    <button type="button" id="prev-day" class="nav-btn">←</button>
+    <label class="date-label">
+      <span id="date-label-text">日期</span>
+      <select id="date-select"></select>
+    </label>
+    <button type="button" id="next-day" class="nav-btn">→</button>
+    <p id="edition-meta" class="edition-meta"></p>
+  </section>
+
+  <div id="toast" class="toast" hidden></div>
+  <p id="loading" class="loading">載入中…</p>
+
+  <section id="lead" aria-label="Headline"></section>
+
+  <h2 id="hk-heading" class="section-heading hk">香港新聞</h2>
+  <section id="hk-stories" class="story-grid"></section>
+
+  <h2 id="world-heading" class="section-heading world">世界新聞</h2>
+  <section id="world-stories" class="story-grid"></section>
+
+  <h2 id="monthly-heading" class="section-heading monthly">每月十大新聞</h2>
+  <p id="monthly-meta" class="monthly-meta"></p>
+  <section id="monthly-stories" class="story-grid"></section>
+</main>
+
+<footer class="site-footer">
+  <p id="footer-text">小朋友新聞台 Kids News · 新聞內容附來源連結</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
