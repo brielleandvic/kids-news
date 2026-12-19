@@ -182,24 +182,24 @@
         {
           "section": "world",
           "headline": {
-            "zh": "NASA望遠鏡影咗一張星星相",
-            "en": "NASA telescope takes a star picture"
+            "zh": "戰爭令油價上升",
+            "en": "War pushes oil prices up"
           },
           "body": {
-            "zh": "美國太空總署嘅羅曼太空望遠鏡影咗獵戶座星雲嘅大相，嗰度係新星星誕生嘅雲。張相由八個畫面拼埋一齊，只用咗11個鐘頭影。佢幫科學家了解星星同行星點樣開始。",
-            "en": "NASA's Roman Space Telescope took a big picture of the Orion Nebula, a cloud where new stars are born. The picture joins eight views together and took only 11 hours to make. It helps scientists learn how stars and planets begin."
+            "zh": "美國同以色列正同中東國家伊朗打仗，因為佢哋對伊朗嘅核計劃意見唔同，核計劃係用一種好強大能量嘅工作。打仗令油船好難經霍爾木茲海峽航行，推高全世界能源價格，汽車同巴士用嘅汽油可能令家庭畀多啲錢。卡塔爾同巴基斯坦正幫雙方傾談，希望結束戰爭。",
+            "en": "The United States and Israel are at war with Iran, a country in the Middle East, because they disagree about Iran's nuclear programme, which is work with a very powerful kind of energy. The fighting has made it hard for oil ships to travel through the Strait of Hormuz and has pushed up energy prices around the world, so petrol for cars and buses can cost families more. Qatar and Pakistan are helping the two sides talk to each other to try to end the war."
           },
-          "imageUrl": "images/20261219-9.jpg",
+          "imageUrl": "images/20261219-9war.jpg",
           "imageCaption": {
-            "zh": "羅曼望遠鏡影嘅獵戶座星雲",
-            "en": "Roman telescope picture of the Orion Nebula"
+            "zh": "資料圖片：卡塔爾首相，佢正幫雙方傾談",
+            "en": "File photo: Qatar's prime minister, who is helping the sides talk"
           },
           "topicText": {
-            "zh": "NASA望遠鏡影咗一張星星相",
-            "en": "NASA telescope takes a star picture"
+            "zh": "各國傾談結束戰爭",
+            "en": "Countries talk to end the war"
           },
-          "sourceName": "NASA",
-          "sourceUrl": "https://www.cnn.com/2026/12/17/health/first-chimp-pacemaker-roger?cid=external-feeds_iluminar_meta"
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?utm_source=bluesky&utm_medium=social&utm_campaign=socialPulse"
         },
         {
           "section": "world",
@@ -1581,29 +1581,6 @@
         "date": "2026-12-13"
       },
       {
-        "section": "world",
-        "headline": {
-          "zh": "韋伯望遠鏡可能見到第一批星星",
-          "en": "Webb telescope may see the first stars"
-        },
-        "body": {
-          "zh": "詹姆斯韋伯太空望遠鏡可能搵到宇宙入面第一批星星。佢哋喺一個叫 Hebe 嘅細星系入面，嗰陣宇宙只有4億4千萬歲。科學家話，第一批星星好大好光，主要由氫同氦組成。",
-          "en": "The James Webb Space Telescope may have found some of the first stars in the Universe. They are in a small galaxy called Hebe, which existed when the Universe was only 440 million years old. Scientists say these first stars were very big and bright, made mostly of hydrogen and helium."
-        },
-        "imageUrl": "images/20261219-8.jpg",
-        "imageCaption": {
-          "zh": "韋伯望遠鏡影到嘅 Hebe 星系",
-          "en": "Webb telescope view of galaxy Hebe"
-        },
-        "topicText": {
-          "zh": "韋伯望遠鏡第一批星星",
-          "en": "Webb telescope first stars"
-        },
-        "sourceName": "ESA",
-        "sourceUrl": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
-        "date": "2026-12-19"
-      },
-      {
         "section": "hk",
         "headline": {
           "zh": "啟德將有不用路軌的新列車",
@@ -1625,6 +1602,29 @@
         "sourceName": "am730",
         "sourceUrl": "https://www.am730.com.hk/columns/2014480",
         "date": "2026-12-17"
+      },
+      {
+        "section": "world",
+        "headline": {
+          "zh": "戰爭令油價上升",
+          "en": "War pushes oil prices up"
+        },
+        "body": {
+          "zh": "美國同以色列正同中東國家伊朗打仗，因為佢哋對伊朗嘅核計劃意見唔同，核計劃係用一種好強大能量嘅工作。打仗令油船好難經霍爾木茲海峽航行，推高全世界能源價格，汽車同巴士用嘅汽油可能令家庭畀多啲錢。卡塔爾同巴基斯坦正幫雙方傾談，希望結束戰爭。",
+          "en": "The United States and Israel are at war with Iran, a country in the Middle East, because they disagree about Iran's nuclear programme, which is work with a very powerful kind of energy. The fighting has made it hard for oil ships to travel through the Strait of Hormuz and has pushed up energy prices around the world, so petrol for cars and buses can cost families more. Qatar and Pakistan are helping the two sides talk to each other to try to end the war."
+        },
+        "imageUrl": "images/20261219-9war.jpg",
+        "imageCaption": {
+          "zh": "資料圖片：卡塔爾首相，佢正幫雙方傾談",
+          "en": "File photo: Qatar's prime minister, who is helping the sides talk"
+        },
+        "topicText": {
+          "zh": "各國傾談結束戰爭",
+          "en": "Countries talk to end the war"
+        },
+        "sourceName": "Al Jazeera",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?utm_source=bluesky&utm_medium=social&utm_campaign=socialPulse",
+        "date": "2026-12-19"
       },
       {
         "section": "hk",
@@ -1652,48 +1652,25 @@
       {
         "section": "hk",
         "headline": {
-          "zh": "瑪麗醫院新大樓下月啟用",
-          "en": "Queen Mary Hospital new block opens next month"
+          "zh": "瑪麗醫院新大樓下月開始搬",
+          "en": "Queen Mary Hospital starts moving to new block next month"
         },
         "body": {
-          "zh": "瑪麗醫院的新大樓會在明年1月11日起，慢慢開始提供服務。新大樓天台有直升機停機坪，直升機可以停在那裏幫忙接送病人。到了農曆新年前，新大樓的服務希望可以全部開放。",
-          "en": "Queen Mary Hospital's new block will start services step by step from 11 January next year. There is a helicopter pad on the roof to help carry patients. All services hope to be open before Lunar New Year."
+          "zh": "瑪麗醫院新大樓有28部升降機，已經完成檢查，確保安全運作。醫院期望下個月開始，將服務由有90年歷史嘅舊院搬去新大樓。新大樓會有更大嘅急症室同新手術室，環境會更加舒適。",
+          "en": "Queen Mary Hospital's new block has 28 lifts, all checked for safety. The hospital hopes to start moving services from the 90-year-old building next month. The new block has a bigger emergency department and new operating theatres."
         },
-        "imageUrl": "images/20261218-4.png",
+        "imageUrl": null,
         "imageCaption": {
-          "zh": "從高空看瑪麗醫院新大樓",
-          "en": "Queen Mary Hospital new block from above"
+          "zh": "",
+          "en": ""
         },
         "topicText": {
-          "zh": "瑪麗醫院新大樓下月啟用",
-          "en": "Queen Mary Hospital new block opens next month"
+          "zh": "瑪麗醫院新大樓下月開始搬",
+          "en": "Queen Mary Hospital starts moving to new block next month"
         },
-        "sourceName": "香港01",
-        "sourceUrl": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423100/%E7%91%AA%E9%BA%97%E9%86%AB%E9%99%A2%E6%96%B0%E5%A4%A7%E6%A8%93%E6%98%8E%E5%B9%B41-11%E9%99%B8%E7%BA%8C%E9%81%B7%E5%85%A5%E6%9C%8D%E5%8B%99-1-20%E9%96%8B%E6%80%A5%E7%97%87-%E6%9B%BE%E6%9C%89%E5%A3%9E%F0%A8%8B%A2%E9%A2%A8%E6%B3%A2",
-        "date": "2026-12-18"
-      },
-      {
-        "section": "hk",
-        "headline": {
-          "zh": "葵涌醫院新大樓開幕",
-          "en": "Kwai Chung Hospital new block opens"
-        },
-        "body": {
-          "zh": "葵涌醫院今日為新大樓舉行開幕禮，亦慶祝醫院45周年。新大樓好像一個小社區，病人可以一起生活，慢慢康復，學習煮飯和工作。醫院還有專為兒童和青少年而設的大樓，幫助他們照顧心情和腦部健康。",
-          "en": "Kwai Chung Hospital opened its new block today and celebrated its 45th anniversary. The new block is like a small community where patients live together, recover slowly, and learn cooking and work. There is also a block for children and teenagers to help their feelings and brain health."
-        },
-        "imageUrl": "images/20261218-3.jpg",
-        "imageCaption": {
-          "zh": "葵涌醫院新大樓",
-          "en": "Kwai Chung Hospital new block"
-        },
-        "topicText": {
-          "zh": "葵涌醫院新大樓開幕",
-          "en": "Kwai Chung Hospital new block opens"
-        },
-        "sourceName": "RTHK 香港電台",
-        "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1882057-20261218.htm",
-        "date": "2026-12-18"
+        "sourceName": "政府新聞網",
+        "sourceUrl": "https://www.info.gov.hk/gia/general/202612/12/P2026121200311.htm",
+        "date": "2026-12-14"
       },
       {
         "section": "hk",
@@ -1786,6 +1763,29 @@
         "sourceName": "BBC",
         "sourceUrl": "https://www.bbc.com/news/articles/cw1mddpmd47po",
         "date": "2026-12-18"
+      },
+      {
+        "section": "hk",
+        "headline": {
+          "zh": "海關喺包裹入面發現13隻活龜",
+          "en": "Customs finds 13 live turtles in a parcel"
+        },
+        "body": {
+          "zh": "香港海關12月13日喺香港國際機場，檢查一個由美國寄嚟嘅包裹。包裹寫住入面係陶瓷杯，但海關人員發現入面有13隻活龜。呢啲龜懷疑係瀕危動物，即係數量好少、需要保護嘅動物，案件已經交俾漁農自然護理署跟進。",
+          "en": "On 13 December, Hong Kong Customs checked a parcel from the United States at the airport. It said ceramic cups were inside, but officers found 13 live turtles. They are believed to be endangered animals that need protection, and the case was passed to the Agriculture, Fisheries and Conservation Department."
+        },
+        "imageUrl": "images/20261214-2.jpg",
+        "imageCaption": {
+          "zh": "保護瀕危小烏龜",
+          "en": "Protecting endangered turtles"
+        },
+        "topicText": {
+          "zh": "海關喺包裹入面發現13隻活龜",
+          "en": "Customs finds 13 live turtles in a parcel"
+        },
+        "sourceName": "政府新聞網",
+        "sourceUrl": "https://www.info.gov.hk/gia/general/202612/13/P2026121300358.htm",
+        "date": "2026-12-14"
       }
     ]
   }
