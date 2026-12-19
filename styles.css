@@ -134,3 +134,11 @@ figcaption {
 .empty-note { color: var(--muted); font-weight: 600; }
 .site-footer { text-align: center; color: var(--muted); padding: 16px 14px 28px; font-size: .92rem; }
 button:focus-visible, select:focus-visible, a:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+
+.top-nav{position:sticky;top:0;z-index:50;display:flex;gap:8px;justify-content:center;padding:8px 12px;background:rgba(255,248,231,.96);backdrop-filter:blur(6px)}
+.top-nav-btn{border:0;cursor:pointer;font:inherit;font-weight:800;font-size:1rem;padding:10px 18px;min-height:46px;border-radius:999px;background:var(--blue);color:#fff;box-shadow:var(--shadow)}
+.top-nav-btn.gold{background:#f5b301;color:#3a2a00}
+figcaption{clear:both}
+.card-body h3{margin-top:2px}
+#monthly-heading{scroll-margin-top:70px}
+#lead{scroll-margin-top:70px}

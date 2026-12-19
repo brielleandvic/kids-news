@@ -7,7 +7,7 @@ const UI = {
     date: "日期",
     hk: "香港新聞",
     world: "世界新聞",
-    monthly: "每月十大新聞",
+    monthly: "每月十大新聞", jumpToday: "📰 今日新聞", jumpMonthly: "🏆 每月10大新聞",
     listen: "聽新聞",
     stop: "停止",
     source: "新聞來源",
@@ -28,7 +28,7 @@ const UI = {
     date: "Date",
     hk: "Hong Kong News",
     world: "World News",
-    monthly: "Top 10 News of the Month",
+    monthly: "Top 10 News of the Month", jumpToday: "📰 Today's News", jumpMonthly: "🏆 Monthly Top 10",
     listen: "Listen",
     stop: "Stop",
     source: "Source",
@@ -242,6 +242,8 @@ function render() {
   $("hk-heading").textContent = ui.hk;
   $("world-heading").textContent = ui.world;
   $("monthly-heading").textContent = ui.monthly;
+  $("jump-today").textContent = ui.jumpToday;
+  $("jump-monthly").textContent = ui.jumpMonthly;
   $("footer-text").textContent = ui.footer;
   $("prev-day").setAttribute("aria-label", ui.prev);
   $("next-day").setAttribute("aria-label", ui.next);
@@ -326,3 +328,10 @@ fetch("data.json", { cache: "no-cache" })
   .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
   .then((json) => { data = json; render(); })
   .catch(() => { $("loading").textContent = UI[lang].loadError; });
+
+document.getElementById("jump-monthly").addEventListener("click", () => {
+  document.getElementById("monthly-heading").scrollIntoView({ behavior: "smooth" });
+});
+document.getElementById("jump-today").addEventListener("click", () => {
+  document.getElementById("lead").scrollIntoView({ behavior: "smooth" });
+});
