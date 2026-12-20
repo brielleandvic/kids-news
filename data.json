@@ -138,24 +138,24 @@
         {
           "section": "hk",
           "headline": {
-            "zh": "古洞北新交通交匯處啟用",
-            "en": "New Kwu Tung North transport interchange opens"
+            "zh": "平安夜除夕港鐵通宵行駛",
+            "en": "MTR runs all night on Christmas Eve and New Year's Eve"
           },
           "body": {
-            "zh": "古洞北公共運輸交匯處在12月20日正式啟用。新開辦的專線小巴509號線會經過北區醫院、上水站和聯和墟。交匯處設有巴士和專線小巴總站、的士站、上落客區和單車停泊處。",
-            "en": "The Kwu Tung North public transport interchange opened on 20 December. The new minibus route 509 passes North District Hospital, Sheung Shui Station and Luen Wo Hui. The interchange has bus and minibus termini, a taxi stand, pick-up and drop-off areas and bicycle parking."
+            "zh": "港鐵在平安夜和除夕會加強服務，大部分鐵路綫和七條輕鐵綫會通宵行駛。冬至、平安夜和除夕下午三時起，八條本地鐵路綫會逐步加密班次。迪士尼綫在除夕會延長服務至凌晨二時，方便市民慶祝後回家。",
+            "en": "The MTR will strengthen services on Christmas Eve and New Year's Eve, with most railway lines and seven Light Rail routes running all night. From 3 p.m. on the Winter Solstice, Christmas Eve and New Year's Eve, eight local railway lines will gradually run more trains. The Disneyland Resort line will run until 2 a.m. on New Year's Eve, helping people get home after celebrations."
           },
-          "imageUrl": "images/20261220-7.jpeg",
+          "imageUrl": "images/20261220-7new.jpg",
           "imageCaption": {
-            "zh": "古洞北公共運輸交匯處已經啟用。",
-            "en": "The Kwu Tung North public transport interchange has opened."
+            "zh": "港鐵列車",
+            "en": "An MTR train"
           },
           "topicText": {
-            "zh": "古洞北新交通交匯處啟用",
-            "en": "New Kwu Tung North transport interchange opens"
+            "zh": "港鐵通宵行駛",
+            "en": "MTR all-night service"
           },
-          "sourceName": "香港01",
-          "sourceUrl": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423291/%E5%8F%A4%E6%B4%9E%E5%8C%97%E5%85%AC%E5%85%B1%E9%81%8B%E8%BC%B8%E4%BA%A4%E5%8C%AF%E8%99%9512-20%E5%95%9F%E7%94%A8-%E5%88%86%E4%B8%89%E9%9A%8E%E6%AE%B5%E9%81%8B%E4%BD%9C-%E5%B7%B4%E5%A3%AB%E5%B0%8F%E5%B7%B4%E7%B7%9A%E4%B8%80%E8%A6%BD"
+          "sourceName": "RTHK",
+          "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1882135-20261219.htm"
         },
         {
           "section": "world",
@@ -226,24 +226,24 @@
         {
           "section": "world",
           "headline": {
-            "zh": "修道院貓Maeve有溫暖的家",
-            "en": "Abbey cat Maeve gets a warm home"
+            "zh": "澳洲多處電腦受黑客攻擊",
+            "en": "Hackers hit computers across Australia"
           },
           "body": {
-            "zh": "Maeve是一隻黑貓，在北約克郡的里沃修道院附近住了兩年。一名在這座12世紀修道院工作的員工在聖誕節前收養了牠。Maeve現在安全地在室內睡覺，春天可能再到修道院探訪。",
-            "en": "Maeve, a black cat, lived around Rievaulx Abbey in North Yorkshire for two years. A worker at the 12th-century abbey has adopted her in time for Christmas. Maeve now sleeps safely indoors and may visit the abbey again in spring."
+            "zh": "在澳洲，黑客攻擊了一個大型政府部門的電腦。部門一些網上表格要暫停，讓工作人員檢查發生甚麼事。澳洲今個月已有超過90個機構的電腦受攻擊，包括商店和一間銀行。一間大型超級市場表示，網上購物要到明年才會重新開始。",
+            "en": "In Australia, hackers have attacked the computers of a big government department. Some of its online forms had to stop while workers checked what happened. More than 90 groups in Australia have had computer attacks this month, including shops and a bank. One big supermarket says its online shopping will not start again until next year."
           },
-          "imageUrl": "images/20261220-11.jpg",
+          "imageUrl": "images/20261220-11new.jpg",
           "imageCaption": {
-            "zh": "黑貓Maeve坐在里沃修道院的破牆上。",
-            "en": "Maeve the black cat sits on a ruined wall at Rievaulx Abbey."
+            "zh": "示意圖：小型模型人物在電腦程式碼前用電腦工作。",
+            "en": "Illustration: small model people work at computers in front of computer code."
           },
           "topicText": {
-            "zh": "修道院貓Maeve有溫暖的家",
-            "en": "Abbey cat Maeve gets a warm home"
+            "zh": "澳洲多處電腦受黑客攻擊",
+            "en": "Hackers hit computers across Australia"
           },
-          "sourceName": "BBC",
-          "sourceUrl": "https://www.everywherenews.net/news/articles/cqzr5rg3n420o"
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department"
         }
       ]
     },
@@ -1876,25 +1876,25 @@
       {
         "section": "hk",
         "headline": {
-          "zh": "瑪麗醫院新大樓下個月開始搬",
-          "en": "Queen Mary Hospital starts moving to new block next month"
+          "zh": "瑪麗醫院新大樓下月啟用",
+          "en": "Queen Mary Hospital new block opens next month"
         },
         "body": {
-          "zh": "瑪麗醫院新大樓有28部升降機，已經完成檢查，確保安全運作。醫院期望下個月開始，將服務由有90年歷史的舊院搬去新大樓。新大樓會有更大的急症室和新手術室，環境會更加舒適。",
-          "en": "Queen Mary Hospital's new block has 28 lifts, all checked for safety. The hospital hopes to start moving services from the 90-year-old building next month. The new block has a bigger emergency department and new operating theatres."
+          "zh": "瑪麗醫院的新大樓會在明年1月11日起，慢慢開始提供服務。新大樓天台有直升機停機坪，直升機可以停在那裏幫忙接送病人。到了農曆新年前，新大樓的服務希望可以全部開放。",
+          "en": "Queen Mary Hospital's new block will start services step by step from 11 January next year. There is a helicopter pad on the roof to help carry patients. All services hope to be open before Lunar New Year."
         },
-        "imageUrl": null,
+        "imageUrl": "images/monthly-4.png",
         "imageCaption": {
-          "zh": "",
-          "en": ""
+          "zh": "從高空看瑪麗醫院新大樓和附近醫院大樓",
+          "en": "Queen Mary Hospital new block from above"
         },
         "topicText": {
-          "zh": "醫院新大樓",
-          "en": "Queen Mary Hospital starts moving to new block next month"
+          "zh": "瑪麗醫院新大樓下月啟用",
+          "en": "Queen Mary Hospital new block opens next month"
         },
-        "sourceName": "政府新聞網",
-        "sourceUrl": "https://www.info.gov.hk/gia/general/202612/12/P2026121200311.htm",
-        "date": "2026-12-14"
+        "sourceName": "香港01",
+        "sourceUrl": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423100/%E7%91%AA%E9%BA%97%E9%86%AB%E9%99%A2%E6%96%B0%E5%A4%A7%E6%A8%93%E6%98%8E%E5%B9%B41-11%E9%99%B8%E7%BA%8C%E9%81%B7%E5%85%A5%E6%9C%8D%E5%8B%99-1-20%E9%96%8B%E6%80%A5%E7%97%87-%E6%9B%BE%E6%9C%89%E5%A3%9E%F0%A8%8B%A2%E9%A2%A8%E6%B3%A2",
+        "date": "2026-12-18"
       },
       {
         "section": "hk",
@@ -1920,29 +1920,6 @@
         "date": "2026-12-17"
       },
       {
-        "section": "hk",
-        "headline": {
-          "zh": "葵涌醫院新大樓開幕",
-          "en": "Kwai Chung Hospital new block opens"
-        },
-        "body": {
-          "zh": "葵涌醫院今日為新大樓舉行開幕禮，亦慶祝醫院45周年。新大樓好像一個小社區，病人可以一起生活，慢慢康復，學習煮飯和工作。醫院還有專為兒童和青少年而設的大樓，幫助他們照顧心情和腦部健康。",
-          "en": "Kwai Chung Hospital opened its new block today and celebrated its 45th anniversary. The new block is like a small community where patients live together, recover slowly, and learn cooking and work. There is also a block for children and teenagers to help their feelings and brain health."
-        },
-        "imageUrl": "images/monthly-6.jpg",
-        "imageCaption": {
-          "zh": "葵涌醫院新大樓",
-          "en": "Kwai Chung Hospital new block"
-        },
-        "topicText": {
-          "zh": "葵涌醫院新大樓",
-          "en": "Kwai Chung Hospital new block opens"
-        },
-        "sourceName": "RTHK 香港電台",
-        "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1882057-20261218.htm",
-        "date": "2026-12-18"
-      },
-      {
         "section": "world",
         "headline": {
           "zh": "斐濟旱災需要更多水",
@@ -1952,7 +1929,7 @@
           "zh": "斐濟因為嚴重旱災，將全國災難狀態延長多30日。當地受監測的水源超過65%處於危急水平。政府正向更多社區運送緊急供水。",
           "en": "Fiji has extended its national state of disaster for 30 more days because of a severe drought. More than 65% of its monitored water sources are at critical levels. The government is bringing emergency water supplies to more communities."
         },
-        "imageUrl": "images/monthly-7.jpg",
+        "imageUrl": "images/monthly-6.jpg",
         "imageCaption": {
           "zh": "資料圖片：斐濟一個有綠樹和白色沙灘的小熱帶島嶼。",
           "en": "File photo: a small tropical island in Fiji with green trees and white beaches."
@@ -1964,6 +1941,29 @@
         "sourceName": "BBC",
         "sourceUrl": "https://www.everywherenews.net/news/articles/cknv4v5pg1leo",
         "date": "2026-12-20"
+      },
+      {
+        "section": "hk",
+        "headline": {
+          "zh": "葵涌醫院新大樓開幕",
+          "en": "Kwai Chung Hospital new block opens"
+        },
+        "body": {
+          "zh": "葵涌醫院今日為新大樓舉行開幕禮，亦慶祝醫院45周年。新大樓好像一個小社區，病人可以一起生活，慢慢康復，學習煮飯和工作。醫院還有專為兒童和青少年而設的大樓，幫助他們照顧心情和腦部健康。",
+          "en": "Kwai Chung Hospital opened its new block today and celebrated its 45th anniversary. The new block is like a small community where patients live together, recover slowly, and learn cooking and work. There is also a block for children and teenagers to help their feelings and brain health."
+        },
+        "imageUrl": "images/monthly-7.jpg",
+        "imageCaption": {
+          "zh": "葵涌醫院新大樓",
+          "en": "Kwai Chung Hospital new block"
+        },
+        "topicText": {
+          "zh": "葵涌醫院新大樓",
+          "en": "Kwai Chung Hospital new block opens"
+        },
+        "sourceName": "RTHK 香港電台",
+        "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1882057-20261218.htm",
+        "date": "2026-12-18"
       },
       {
         "section": "hk",
@@ -2014,24 +2014,24 @@
       {
         "section": "world",
         "headline": {
-          "zh": "美國發現一種細小新動物",
-          "en": "A tiny new animal is found in America"
+          "zh": "威爾斯停售含塑膠濕紙巾",
+          "en": "Wales stops selling plastic wet wipes"
         },
         "body": {
-          "zh": "科學家在美國科羅拉多州的山裏發現一種新鼩鼱。鼩鼱是很小、有一點像老鼠的動物。牠的名字意思是細小，是那裏80多年來第一種新發現的陸地哺乳動物。",
-          "en": "Scientists found a new kind of shrew in the mountains of Colorado, in the United States. A shrew is a very small animal that looks a little like a mouse. Its name means tiny, and it is the first new land mammal found there in more than 80 years."
+          "zh": "英國威爾斯已經停止商店售賣含塑膠的濕紙巾。塑膠可以在大自然留很久，還會堵塞去水渠。大家可以用無塑膠濕紙巾，用完要丟進垃圾桶，不要丟進廁所。",
+          "en": "Wales, in the United Kingdom, has stopped shops selling wet wipes that contain plastic. Plastic can stay in nature for a very long time and can block drains. People can still use plastic-free wipes, and used wipes should go in the bin, not the toilet."
         },
         "imageUrl": "images/monthly-10.jpg",
         "imageCaption": {
-          "zh": "新鼩鼱細小頭骨特寫，附比例尺",
-          "en": "Close-up of the tiny shrew skull"
+          "zh": "手從包裝取出濕紙巾",
+          "en": "A hand takes a wet wipe from a packet"
         },
         "topicText": {
-          "zh": "美國發現一種細小新動物",
-          "en": "A tiny new animal is found in America"
+          "zh": "塑膠濕紙巾",
+          "en": "Wales stops selling plastic wet wipes"
         },
-        "sourceName": "CNN",
-        "sourceUrl": "https://www.cnn.com/2026/12/17/science/shrew-new-land-mammal?cid=external-feeds_iluminar_meta",
+        "sourceName": "BBC",
+        "sourceUrl": "https://www.bbc.com/news/articles/cw1mddpmd47po",
         "date": "2026-12-18"
       }
     ]
