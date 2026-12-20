@@ -1,6 +1,253 @@
 {
   "editions": [
     {
+      "date": "2026-12-20",
+      "stories": [
+        {
+          "section": "hk",
+          "headline": {
+            "zh": "香港亞運隊贏得54面獎牌",
+            "en": "Hong Kong Asian Games team wins 54 medals"
+          },
+          "body": {
+            "zh": "中國香港隊在第20屆亞洲運動會贏得11面金牌、19面銀牌和24面銅牌，一共54面獎牌。金牌數目和獎牌總數都打破香港紀錄。12月20日，運動員代表在沙田馬場出席慶祝和支票頒授儀式。",
+            "en": "Hong Kong, China won 11 gold, 19 silver and 24 bronze medals at the 20th Asian Games, 54 medals in all. Both the gold medal count and the total broke Hong Kong records. On 20 December, athlete representatives joined a celebration and cheque presentation at Sha Tin Racecourse."
+          },
+          "imageUrl": "images/20261220-1.jpg",
+          "imageCaption": {
+            "zh": "運動員代表和嘉賓在支票頒授儀式上合照。",
+            "en": "Athlete representatives and guests pose for a photo at the cheque presentation."
+          },
+          "topicText": {
+            "zh": "香港亞運隊贏得54面獎牌",
+            "en": "Hong Kong Asian Games team wins 54 medals"
+          },
+          "sourceName": "紫荊網",
+          "sourceUrl": "https://zijing.com.cn/web/article/1584262504380723200/web/content_1584262504380723200.html"
+        },
+        {
+          "section": "hk",
+          "headline": {
+            "zh": "香港今晨只有10.3度",
+            "en": "Hong Kong was only 10.3 degrees this morning"
+          },
+          "body": {
+            "zh": "寒冷天氣警告正在生效。天文台總部今晨錄得十點三度，是入冬以來最低紀錄，大帽山更只有一點四度。早上和晚上天氣寒冷，大家外出要穿足夠衣服保暖。",
+            "en": "A cold weather warning is in force. The Observatory headquarters recorded 10.3 degrees this morning, the lowest so far this winter, and Tai Mo Shan was only 1.4 degrees. Mornings and evenings are cold, so wear enough warm clothes when going out."
+          },
+          "imageUrl": "images/20261220-2.jpg",
+          "imageCaption": {
+            "zh": "香港天氣轉冷，市民外出要注意保暖。",
+            "en": "Hong Kong has turned cold, so keep warm when going out."
+          },
+          "topicText": {
+            "zh": "香港今晨只有10.3度",
+            "en": "Hong Kong was only 10.3 degrees this morning"
+          },
+          "sourceName": "am730",
+          "sourceUrl": "https://www.am730.com.hk/article/1070133"
+        },
+        {
+          "section": "hk",
+          "headline": {
+            "zh": "海關找到80隻活雀鳥",
+            "en": "Customs finds 80 live birds"
+          },
+          "body": {
+            "zh": "海關在落馬洲支線管制站檢查一名旅客的行李，找到80隻放在鳥籠內的活雀鳥。這批雀鳥懷疑是非法進口，案件已交給漁農自然護理署跟進。沒有有效健康證明書，不可以把雀鳥帶進香港。",
+            "en": "Customs officers checked a traveller's luggage at Lok Ma Chau Spur Line control point and found 80 live birds in cages. The birds were suspected to have been brought in illegally, and the case was passed to the Agriculture, Fisheries and Conservation Department. Birds cannot be brought into Hong Kong without a valid health certificate."
+          },
+          "imageUrl": "images/20261220-3.jpg",
+          "imageCaption": {
+            "zh": "保護雀鳥",
+            "en": "Protecting birds"
+          },
+          "topicText": {
+            "zh": "保護雀鳥",
+            "en": "Protecting birds"
+          },
+          "sourceName": "RTHK",
+          "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1882167-20261219.htm"
+        },
+        {
+          "section": "hk",
+          "headline": {
+            "zh": "除夕羅湖口岸開至凌晨3時",
+            "en": "Lo Wu crossing opens until 3 a.m. on New Year's Eve"
+          },
+          "body": {
+            "zh": "除夕夜，羅湖口岸旅客清關服務會延長至元旦日凌晨3時。港鐵東鐵綫也會延長服務時間。深圳灣口岸的旅客和客車清關服務會通宵運作。",
+            "en": "On New Year's Eve, passenger clearance at Lo Wu crossing will be extended until 3 a.m. on New Year's Day. The MTR East Rail line will also run later. Passenger and coach clearance at Shenzhen Bay crossing will operate all night."
+          },
+          "imageUrl": "images/20261220-4.jpg",
+          "imageCaption": {
+            "zh": "資料圖片：除夕口岸和交通服務會延長。",
+            "en": "File photo: border and transport services will run later on New Year's Eve."
+          },
+          "topicText": {
+            "zh": "除夕羅湖口岸開至凌晨3時",
+            "en": "Lo Wu crossing opens until 3 a.m. on New Year's Eve"
+          },
+          "sourceName": "am730",
+          "sourceUrl": "https://www.am730.com.hk/article/1070037"
+        },
+        {
+          "section": "hk",
+          "headline": {
+            "zh": "全港18間避寒中心開放",
+            "en": "18 cold shelters open across Hong Kong"
+          },
+          "body": {
+            "zh": "民政事務總署12月20日在各區開放18間臨時避寒中心。中心免費提供墊褥、毛氈或棉被、熱食和熱水。寒冷天氣警告生效期間，中心會繼續開放。",
+            "en": "The Home Affairs Department opened 18 temporary cold shelters in different districts on 20 December. They provide free mattresses, blankets or quilts, hot food and hot water. The shelters will stay open while the cold weather warning is in force."
+          },
+          "imageUrl": null,
+          "imageCaption": {
+            "zh": "",
+            "en": ""
+          },
+          "topicText": {
+            "zh": "避寒中心",
+            "en": "Cold shelters"
+          },
+          "sourceName": "政府新聞網",
+          "sourceUrl": "https://www.info.gov.hk/gia/general/202612/20/P2026122000485.htm"
+        },
+        {
+          "section": "hk",
+          "headline": {
+            "zh": "香港傳統技藝有人傳承",
+            "en": "Hong Kong's traditional skills are passed on"
+          },
+          "body": {
+            "zh": "首批香港非物質文化遺產代表作名錄確認了21名個人和15個群體為傳承人。名錄有18個項目，包括粵劇、長洲太平清醮和中秋節大坑舞火龍。他們會獲頒證書，有關部門也會拍攝短片介紹這些技藝。",
+            "en": "The first Hong Kong Intangible Cultural Heritage representative list has confirmed 21 individuals and 15 groups as bearers. The list has 18 items, including Cantonese opera, the Cheung Chau Bun Festival and the Tai Hang Fire Dragon Dance at Mid-Autumn Festival. They will receive certificates, and short films will be made to introduce these skills."
+          },
+          "imageUrl": "images/20261220-6.jpg",
+          "imageCaption": {
+            "zh": "香港傳統技藝",
+            "en": "Hong Kong traditional skills"
+          },
+          "topicText": {
+            "zh": "香港傳統技藝",
+            "en": "Hong Kong traditional skills"
+          },
+          "sourceName": "RTHK",
+          "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1882081-20261218.htm"
+        },
+        {
+          "section": "hk",
+          "headline": {
+            "zh": "古洞北新交通交匯處啟用",
+            "en": "New Kwu Tung North transport interchange opens"
+          },
+          "body": {
+            "zh": "古洞北公共運輸交匯處在12月20日正式啟用。新開辦的專線小巴509號線會經過北區醫院、上水站和聯和墟。交匯處設有巴士和專線小巴總站、的士站、上落客區和單車停泊處。",
+            "en": "The Kwu Tung North public transport interchange opened on 20 December. The new minibus route 509 passes North District Hospital, Sheung Shui Station and Luen Wo Hui. The interchange has bus and minibus termini, a taxi stand, pick-up and drop-off areas and bicycle parking."
+          },
+          "imageUrl": "images/20261220-7.jpeg",
+          "imageCaption": {
+            "zh": "古洞北公共運輸交匯處已經啟用。",
+            "en": "The Kwu Tung North public transport interchange has opened."
+          },
+          "topicText": {
+            "zh": "古洞北新交通交匯處啟用",
+            "en": "New Kwu Tung North transport interchange opens"
+          },
+          "sourceName": "香港01",
+          "sourceUrl": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423291/%E5%8F%A4%E6%B4%9E%E5%8C%97%E5%85%AC%E5%85%B1%E9%81%8B%E8%BC%B8%E4%BA%A4%E5%8C%AF%E8%99%9512-20%E5%95%9F%E7%94%A8-%E5%88%86%E4%B8%89%E9%9A%8E%E6%AE%B5%E9%81%8B%E4%BD%9C-%E5%B7%B4%E5%A3%AB%E5%B0%8F%E5%B7%B4%E7%B7%9A%E4%B8%80%E8%A6%BD"
+        },
+        {
+          "section": "world",
+          "headline": {
+            "zh": "斐濟旱災需要更多水",
+            "en": "Fiji needs more water in drought"
+          },
+          "body": {
+            "zh": "斐濟因為嚴重旱災，將全國災難狀態延長多30日。當地受監測的水源超過65%處於危急水平。政府正向更多社區運送緊急供水。",
+            "en": "Fiji has extended its national state of disaster for 30 more days because of a severe drought. More than 65% of its monitored water sources are at critical levels. The government is bringing emergency water supplies to more communities."
+          },
+          "imageUrl": "images/20261220-8.jpg",
+          "imageCaption": {
+            "zh": "資料圖片：斐濟一個有綠樹和白色沙灘的小熱帶島嶼。",
+            "en": "File photo: a small tropical island in Fiji with green trees and white beaches."
+          },
+          "topicText": {
+            "zh": "斐濟旱災需要更多水",
+            "en": "Fiji needs more water in drought"
+          },
+          "sourceName": "BBC",
+          "sourceUrl": "https://www.everywherenews.net/news/articles/cknv4v5pg1leo"
+        },
+        {
+          "section": "world",
+          "headline": {
+            "zh": "游隼巢箱變得更安全",
+            "en": "Safer nest boxes for falcons"
+          },
+          "body": {
+            "zh": "工人升級了布拉德福德市政廳鐘樓高處的游隼巢箱。他們加了兩條斜道，令雀鳥和雛鳥較不容易被困。攝影機也升級了，可以在2027年繁殖季節前留意雀鳥。",
+            "en": "Workers upgraded peregrine falcon nest boxes high on Bradford City Hall clock tower. They added two ramps so birds and chicks are less likely to get trapped. Cameras were also upgraded to watch for the birds before the 2027 breeding season."
+          },
+          "imageUrl": "images/20261220-9.jpg",
+          "imageCaption": {
+            "zh": "一名穿橙色衣服、戴安全帽的工人在高高的鐘樓頂工作。",
+            "en": "A worker in orange clothes and a hard hat works on the tall clock tower roof."
+          },
+          "topicText": {
+            "zh": "游隼巢箱變得更安全",
+            "en": "Safer nest boxes for falcons"
+          },
+          "sourceName": "BBC",
+          "sourceUrl": "https://d33fn5lypxzr2z.cloudfront.net/news/articles/ck20v03jzv61o"
+        },
+        {
+          "section": "world",
+          "headline": {
+            "zh": "蛋殼裏的小鯊魚",
+            "en": "A baby shark inside its egg case"
+          },
+          "body": {
+            "zh": "潛水員Kirsty Andrews憑一張小點貓鯊在蛋殼裏成長的相片得獎。她在拉斯林島對出海面潛水時拍下這張相。這個獎項幫助大家認識鯊魚，以及牠們為甚麼需要保護。",
+            "en": "Diver Kirsty Andrews won an award for a photograph of a small-spotted catshark developing inside its egg case. She took the picture during a dive off Rathlin Island. The award helps people learn about sharks and why they need protection."
+          },
+          "imageUrl": "images/20261220-10.jpg",
+          "imageCaption": {
+            "zh": "一條小點貓鯊在透明蛋殼裏面水中成長。",
+            "en": "A small-spotted catshark developing inside its clear egg case underwater."
+          },
+          "topicText": {
+            "zh": "蛋殼裏的小鯊魚",
+            "en": "A baby shark inside its egg case"
+          },
+          "sourceName": "BBC",
+          "sourceUrl": "https://www.everywherenews.net/news/articles/cqx2x83pj1g1o"
+        },
+        {
+          "section": "world",
+          "headline": {
+            "zh": "修道院貓Maeve有溫暖的家",
+            "en": "Abbey cat Maeve gets a warm home"
+          },
+          "body": {
+            "zh": "Maeve是一隻黑貓，在北約克郡的里沃修道院附近住了兩年。一名在這座12世紀修道院工作的員工在聖誕節前收養了牠。Maeve現在安全地在室內睡覺，春天可能再到修道院探訪。",
+            "en": "Maeve, a black cat, lived around Rievaulx Abbey in North Yorkshire for two years. A worker at the 12th-century abbey has adopted her in time for Christmas. Maeve now sleeps safely indoors and may visit the abbey again in spring."
+          },
+          "imageUrl": "images/20261220-11.jpg",
+          "imageCaption": {
+            "zh": "黑貓Maeve坐在里沃修道院的破牆上。",
+            "en": "Maeve the black cat sits on a ruined wall at Rievaulx Abbey."
+          },
+          "topicText": {
+            "zh": "修道院貓Maeve有溫暖的家",
+            "en": "Abbey cat Maeve gets a warm home"
+          },
+          "sourceName": "BBC",
+          "sourceUrl": "https://www.everywherenews.net/news/articles/cqzr5rg3n420o"
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "stories": [
         {
@@ -1583,6 +1830,29 @@
       {
         "section": "hk",
         "headline": {
+          "zh": "香港亞運隊贏得54面獎牌",
+          "en": "Hong Kong Asian Games team wins 54 medals"
+        },
+        "body": {
+          "zh": "中國香港隊在第20屆亞洲運動會贏得11面金牌、19面銀牌和24面銅牌，一共54面獎牌。金牌數目和獎牌總數都打破香港紀錄。12月20日，運動員代表在沙田馬場出席慶祝和支票頒授儀式。",
+          "en": "Hong Kong, China won 11 gold, 19 silver and 24 bronze medals at the 20th Asian Games, 54 medals in all. Both the gold medal count and the total broke Hong Kong records. On 20 December, athlete representatives joined a celebration and cheque presentation at Sha Tin Racecourse."
+        },
+        "imageUrl": "images/monthly-2.jpg",
+        "imageCaption": {
+          "zh": "運動員代表和嘉賓在支票頒授儀式上合照。",
+          "en": "Athlete representatives and guests pose for a photo at the cheque presentation."
+        },
+        "topicText": {
+          "zh": "香港亞運隊贏得54面獎牌",
+          "en": "Hong Kong Asian Games team wins 54 medals"
+        },
+        "sourceName": "紫荊網",
+        "sourceUrl": "https://zijing.com.cn/web/article/1584262504380723200/web/content_1584262504380723200.html",
+        "date": "2026-12-20"
+      },
+      {
+        "section": "hk",
+        "headline": {
           "zh": "啟德將有不用路軌的新列車",
           "en": "Kai Tak will have a new train without rails"
         },
@@ -1590,7 +1860,7 @@
           "zh": "啟德將有新的智慧綠色集體運輸系統，長約3.5公里，有6個車站，預計2031年通車。列車不用實體鋼軌和架空電纜，用電池行車。它不會排放廢氣，是一種環保新交通。",
           "en": "Kai Tak will have a new smart green transport system, about 3.5 kilometres long with 6 stations, expected to open in 2031. The trains need no rails or overhead cables and run on batteries, with no exhaust fumes."
         },
-        "imageUrl": "images/20261217-2.jpg",
+        "imageUrl": "images/monthly-3.jpg",
         "imageCaption": {
           "zh": "啟德智慧綠色集體運輸系統相關圖片。",
           "en": "Kai Tak smart green transport system"
@@ -1601,29 +1871,6 @@
         },
         "sourceName": "am730",
         "sourceUrl": "https://www.am730.com.hk/columns/2014480",
-        "date": "2026-12-17"
-      },
-      {
-        "section": "hk",
-        "headline": {
-          "zh": "西灣河新圖書館今天啟用",
-          "en": "New Sai Wan Ho library opens today"
-        },
-        "body": {
-          "zh": "西灣河公共圖書館今天啟用，樓高四層，有兒童圖書館。館裏面有約14萬項書籍和視聽資料，還有24小時自助借還書服務。圖書館會舉辦兒童故事時間，給小朋友一起聽故事。",
-          "en": "Sai Wan Ho Public Library opened today, with four floors and a children's library. It has about 140,000 books and audio-visual items and 24-hour self-service borrowing. Story time will be held for children."
-        },
-        "imageUrl": "images/20261217-3.jpg",
-        "imageCaption": {
-          "zh": "西灣河公共圖書館新館，佔地四層。",
-          "en": "The new four-storey Sai Wan Ho library"
-        },
-        "topicText": {
-          "zh": "西灣河新圖書館今天啟用",
-          "en": "New Sai Wan Ho library opens today"
-        },
-        "sourceName": "am730",
-        "sourceUrl": "https://www.am730.com.hk/article/1069063",
         "date": "2026-12-17"
       },
       {
@@ -1652,6 +1899,29 @@
       {
         "section": "hk",
         "headline": {
+          "zh": "西灣河新圖書館今天啟用",
+          "en": "New Sai Wan Ho library opens today"
+        },
+        "body": {
+          "zh": "西灣河公共圖書館今天啟用，樓高四層，有兒童圖書館。館裏面有約14萬項書籍和視聽資料，還有24小時自助借還書服務。圖書館會舉辦兒童故事時間，給小朋友一起聽故事。",
+          "en": "Sai Wan Ho Public Library opened today, with four floors and a children's library. It has about 140,000 books and audio-visual items and 24-hour self-service borrowing. Story time will be held for children."
+        },
+        "imageUrl": "images/monthly-5.jpg",
+        "imageCaption": {
+          "zh": "西灣河公共圖書館新館，佔地四層。",
+          "en": "The new four-storey Sai Wan Ho library"
+        },
+        "topicText": {
+          "zh": "西灣河新圖書館今天啟用",
+          "en": "New Sai Wan Ho library opens today"
+        },
+        "sourceName": "am730",
+        "sourceUrl": "https://www.am730.com.hk/article/1069063",
+        "date": "2026-12-17"
+      },
+      {
+        "section": "hk",
+        "headline": {
           "zh": "葵涌醫院新大樓開幕",
           "en": "Kwai Chung Hospital new block opens"
         },
@@ -1659,7 +1929,7 @@
           "zh": "葵涌醫院今日為新大樓舉行開幕禮，亦慶祝醫院45周年。新大樓好像一個小社區，病人可以一起生活，慢慢康復，學習煮飯和工作。醫院還有專為兒童和青少年而設的大樓，幫助他們照顧心情和腦部健康。",
           "en": "Kwai Chung Hospital opened its new block today and celebrated its 45th anniversary. The new block is like a small community where patients live together, recover slowly, and learn cooking and work. There is also a block for children and teenagers to help their feelings and brain health."
         },
-        "imageUrl": "images/20261218-3.jpg",
+        "imageUrl": "images/monthly-6.jpg",
         "imageCaption": {
           "zh": "葵涌醫院新大樓",
           "en": "Kwai Chung Hospital new block"
@@ -1673,6 +1943,29 @@
         "date": "2026-12-18"
       },
       {
+        "section": "world",
+        "headline": {
+          "zh": "斐濟旱災需要更多水",
+          "en": "Fiji needs more water in drought"
+        },
+        "body": {
+          "zh": "斐濟因為嚴重旱災，將全國災難狀態延長多30日。當地受監測的水源超過65%處於危急水平。政府正向更多社區運送緊急供水。",
+          "en": "Fiji has extended its national state of disaster for 30 more days because of a severe drought. More than 65% of its monitored water sources are at critical levels. The government is bringing emergency water supplies to more communities."
+        },
+        "imageUrl": "images/monthly-7.jpg",
+        "imageCaption": {
+          "zh": "資料圖片：斐濟一個有綠樹和白色沙灘的小熱帶島嶼。",
+          "en": "File photo: a small tropical island in Fiji with green trees and white beaches."
+        },
+        "topicText": {
+          "zh": "斐濟旱災需要更多水",
+          "en": "Fiji needs more water in drought"
+        },
+        "sourceName": "BBC",
+        "sourceUrl": "https://www.everywherenews.net/news/articles/cknv4v5pg1leo",
+        "date": "2026-12-20"
+      },
+      {
         "section": "hk",
         "headline": {
           "zh": "小學生不要用社交媒體",
@@ -1682,7 +1975,7 @@
           "zh": "衞生署說，一般不建議小學生用社交媒體，即是網上和人聊天、分享相片的平台。6至18歲小朋友用電子屏幕玩，每天要少於2小時。每天日間要去戶外最少2小時，幫助保護眼睛，預防近視。",
           "en": "The Department of Health says primary students should generally not use social media. Children aged 6 to 18 should use screens for fun less than 2 hours a day, and spend at least 2 hours outdoors in daytime to protect their eyes."
         },
-        "imageUrl": "images/20261215-2.jpg",
+        "imageUrl": "images/monthly-8.jpg",
         "imageCaption": {
           "zh": "衞生署公布兒童使用電子屏幕健康建議（政府新聞處圖片）",
           "en": "Health advice on children's screen use (government photo)"
@@ -1698,29 +1991,6 @@
       {
         "section": "world",
         "headline": {
-          "zh": "斐濟面對嚴重缺水危機",
-          "en": "Fiji faces a serious water crisis"
-        },
-        "body": {
-          "zh": "斐濟是太平洋一個島國，現在面對嚴重缺水危機。強烈厄爾尼諾令當地很少下雨，造成乾旱，各島都缺水。乾旱天氣預計會繼續，大家要珍惜每一滴水。",
-          "en": "Fiji, a Pacific island country, is suffering a serious water crisis. A strong El Niño has brought very little rain, causing drought and water shortages across the islands. The dry weather is expected to continue, so people must save every drop of water."
-        },
-        "imageUrl": "images/20261219-9fiji.jpg",
-        "imageCaption": {
-          "zh": "斐濟乾旱下的乾土地",
-          "en": "Dry land in drought-hit Fiji"
-        },
-        "topicText": {
-          "zh": "斐濟乾旱",
-          "en": "Fiji drought"
-        },
-        "sourceName": "CNN",
-        "sourceUrl": "https://www.cnn.com/2026/12/16/climate/fiji-water-el-nino-drought-crisis?cid=external-feeds_iluminar_meta",
-        "date": "2026-12-19"
-      },
-      {
-        "section": "world",
-        "headline": {
           "zh": "歐洲計劃擁有自己的太空人火箭",
           "en": "Europe plans its own astronaut rockets"
         },
@@ -1728,7 +1998,7 @@
           "zh": "歐洲領袖投票制定擁有自己太空火箭的計劃。將來，歐洲太空人可以乘坐這些火箭前往太空，甚至前往月球。他們將在兩年後決定這個大計劃是否真的開始。",
           "en": "Leaders in Europe voted to make a plan for their own space rockets. One day, European astronauts could fly to space and even to the Moon in these rockets. They will decide in two years if the big plan will really start."
         },
-        "imageUrl": "images/20261216-8.jpg",
+        "imageUrl": "images/monthly-9.jpg",
         "imageCaption": {
           "zh": "示意圖：太空人和登月器在月球上",
           "en": "Illustration: astronauts and a lander on the Moon"
@@ -1742,29 +2012,6 @@
         "date": "2026-12-16"
       },
       {
-        "section": "hk",
-        "headline": {
-          "zh": "銘記歷史，珍愛和平",
-          "en": "Remember history, cherish peace"
-        },
-        "body": {
-          "zh": "今天是南京大屠殺死難者國家公祭日。香港很多學生和老師參加悼念活動，默哀和獻花。大家記住歷史，也要珍惜和平。",
-          "en": "Today is the National Memorial Day for the victims of the Nanjing Massacre. Many students and teachers in Hong Kong joined memorial activities, stood in silence and laid flowers. We remember history and cherish peace."
-        },
-        "imageUrl": null,
-        "imageCaption": {
-          "zh": "學生悼念暨教育活動",
-          "en": "Students at a memorial activity"
-        },
-        "topicText": {
-          "zh": "國家公祭日",
-          "en": "Remember history, cherish peace"
-        },
-        "sourceName": "紫荊網",
-        "sourceUrl": null,
-        "date": "2026-12-13"
-      },
-      {
         "section": "world",
         "headline": {
           "zh": "美國發現一種細小新動物",
@@ -1774,7 +2021,7 @@
           "zh": "科學家在美國科羅拉多州的山裏發現一種新鼩鼱。鼩鼱是很小、有一點像老鼠的動物。牠的名字意思是細小，是那裏80多年來第一種新發現的陸地哺乳動物。",
           "en": "Scientists found a new kind of shrew in the mountains of Colorado, in the United States. A shrew is a very small animal that looks a little like a mouse. Its name means tiny, and it is the first new land mammal found there in more than 80 years."
         },
-        "imageUrl": "images/20261218-7.jpg",
+        "imageUrl": "images/monthly-10.jpg",
         "imageCaption": {
           "zh": "新鼩鼱細小頭骨特寫，附比例尺",
           "en": "Close-up of the tiny shrew skull"
