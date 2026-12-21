@@ -1,6 +1,231 @@
 {
   "editions": [
     {
+      "date": "2026-12-21",
+      "stories": [
+        {
+          "section": "hk",
+          "headline": {
+            "zh": "學生用電子屏幕不要太久",
+            "en": "Students should not use screens for too long"
+          },
+          "body": {
+            "zh": "衞生署報告指出，許多學生每天用電子屏幕娛樂兩小時或以上。6歲至18歲兒童每天用電子屏幕娛樂，應該少於兩小時，學習時也要定時休息。每使用屏幕20分鐘，可以遠望景物休息20秒，幫助保護眼睛。",
+            "en": "A Department of Health report says many students use electronic screens for fun for two hours or more every day. Children aged 6 to 18 should use screens for fun for less than two hours a day, and take regular breaks when studying. After every 20 minutes of screen use, look at something far away for 20 seconds to help protect your eyes."
+          },
+          "imageUrl": "images/20261221-1.jpg",
+          "imageCaption": {
+            "zh": "衞生署呼籲2至5歲兒童每日使用電子屏幕宜限於1小時內",
+            "en": "The Department of Health advises children aged 2 to 5 to use screens for no more than one hour a day"
+          },
+          "topicText": {
+            "zh": "學生用電子屏幕不要太久",
+            "en": "Students should not use screens for too long"
+          },
+          "sourceName": "am730",
+          "sourceUrl": "https://www.am730.com.hk/article/1069416"
+        },
+        {
+          "section": "hk",
+          "headline": {
+            "zh": "香港今晨九點五度，再破入冬紀錄",
+            "en": "Hong Kong was 9.5 degrees this morning, a new winter record"
+          },
+          "body": {
+            "zh": "寒冷天氣警告正在生效，天文台今晨錄得九點五度，是入冬以來最低紀錄，突破昨天紀錄。新界部分地區只有7度或以下，早上天氣寒冷。大家外出要穿足夠衣服保暖，也要關心家中長者。",
+            "en": "A cold weather warning is in force. The Observatory recorded 9.5 degrees this morning, the lowest so far this winter, breaking yesterday's record. Some parts of the New Territories were only 7 degrees or below, and the morning was cold. Wear enough warm clothes when going out, and take care of older family members."
+          },
+          "imageUrl": "images/20261221-2.jpg",
+          "imageCaption": {
+            "zh": "市民在寒冷天氣穿上厚衣服外出",
+            "en": "People wear thick clothes to go out in the cold weather"
+          },
+          "topicText": {
+            "zh": "香港今晨九點五度，再破入冬紀錄",
+            "en": "Hong Kong was 9.5 degrees this morning, a new winter record"
+          },
+          "sourceName": "am730",
+          "sourceUrl": "https://www.am730.com.hk/article/1070271"
+        },
+        {
+          "section": "hk",
+          "headline": {
+            "zh": "文憑試禁止戴智能眼鏡",
+            "en": "DSE exams will ban smart glasses"
+          },
+          "body": {
+            "zh": "2027年文憑試將禁止考生攜帶或佩戴智能眼鏡，違規會取消全部成績。考生要在筆試開考前45分鐘到達試場，配合檢查。教育界議員鄧飛表示，香港公開考試作弊罕見，新措施是預先訂立規則，保障考試公平。",
+            "en": "From the 2027 Diploma of Secondary Education examinations, candidates must not bring or wear smart glasses, and anyone who breaks the rule will lose all their results. Candidates must arrive at the exam centre 45 minutes before a written paper starts for checks. Education sector lawmaker Tang Fei says cheating in Hong Kong public exams is rare, and the new rule is being set in advance to keep exams fair."
+          },
+          "imageUrl": "images/20261221-3.jpg",
+          "imageCaption": {
+            "zh": "文憑試將禁止考生佩戴智能眼鏡",
+            "en": "Smart glasses will be banned in the DSE examinations"
+          },
+          "topicText": {
+            "zh": "文憑試禁止戴智能眼鏡",
+            "en": "DSE exams will ban smart glasses"
+          },
+          "sourceName": "am730",
+          "sourceUrl": "https://www.am730.com.hk/article/1070304"
+        },
+        {
+          "section": "hk",
+          "headline": {
+            "zh": "長者可以80元檢查健康",
+            "en": "Older people can have a health check for HK$80"
+          },
+          "body": {
+            "zh": "12月30日起，地區康健中心推出長者健齡服務，65至69歲長者可以參加。長者支付80元，就可以檢查認知、行動和心理等範疇。計劃首年提供12萬個名額，幫助長者及早發現健康問題。",
+            "en": "From 30 December, District Health Centres will offer a healthy-ageing service for people aged 65 to 69. For HK$80, older people can have checks of their memory and thinking, movement and mental health. The scheme will provide 120,000 places in its first year, helping older people find health problems early."
+          },
+          "imageUrl": "images/20261221-4.jpg",
+          "imageCaption": {
+            "zh": "長者檢查健康",
+            "en": "Older people have a health check"
+          },
+          "topicText": {
+            "zh": "長者檢查健康",
+            "en": "Older people have a health check"
+          },
+          "sourceName": "RTHK",
+          "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1882077-20261218.htm"
+        },
+        {
+          "section": "hk",
+          "headline": {
+            "zh": "啟德將有智慧綠色新交通",
+            "en": "Kai Tak will have smart green new transport"
+          },
+          "body": {
+            "zh": "香港首個智慧綠色集體運輸系統將在啟德興建，預計2031年投入服務。系統長約三點五公里，有六個高架車站，連接港鐵啟德站和啟德體育園。新系統不用鋪設鋼軌，每程車費約6元，全程約10分鐘。",
+            "en": "Hong Kong's first smart green mass transit system will be built in Kai Tak and is expected to start service in 2031. It will be about 3.5 kilometres long, with six elevated stations linking MTR Kai Tak Station and Kai Tak Sports Park. The new system needs no steel rails, each trip will cost about HK$6, and the whole journey will take about 10 minutes."
+          },
+          "imageUrl": "images/20261221-5.jpg",
+          "imageCaption": {
+            "zh": "政府公布啟德智慧綠色運輸系統2031年投入服務",
+            "en": "The government says the Kai Tak smart green transport system will start service in 2031"
+          },
+          "topicText": {
+            "zh": "啟德將有智慧綠色新交通",
+            "en": "Kai Tak will have smart green new transport"
+          },
+          "sourceName": "am730",
+          "sourceUrl": "https://www.am730.com.hk/article/1069543"
+        },
+        {
+          "section": "hk",
+          "headline": {
+            "zh": "科學館有海洋光影展覽",
+            "en": "Science Museum has an ocean light show"
+          },
+          "body": {
+            "zh": "香港科學館的「遇見海洋」展覽已經開始，會舉行至明年4月14日。參觀者可以在180度光影空間裏面，看見巨鯨和發光魚群，好像在海裏游泳。展覽還介紹40億年前的遠古海洋，提醒大家保護海洋生物。",
+            "en": "The Hong Kong Science Museum's “Meet the Ocean” exhibition has started and runs until 14 April next year. Visitors can see giant whales and glowing shoals of fish in a 180-degree light-and-shadow space, as if swimming in the sea. The exhibition also introduces the ancient ocean of 4 billion years ago and reminds everyone to protect sea creatures."
+          },
+          "imageUrl": "images/20261221-6.jpg",
+          "imageCaption": {
+            "zh": "科學館海洋光影展覽",
+            "en": "Ocean light-and-shadow exhibition at the Science Museum"
+          },
+          "topicText": {
+            "zh": "科學館海洋光影展覽",
+            "en": "Ocean light-and-shadow exhibition at the Science Museum"
+          },
+          "sourceName": "政府新聞網",
+          "sourceUrl": "https://www.info.gov.hk/gia/general/202612/17/P2026121700230.htm"
+        },
+        {
+          "section": "hk",
+          "headline": {
+            "zh": "學校支援有特殊需要的學生",
+            "en": "Schools support students with special needs"
+          },
+          "body": {
+            "zh": "本學年有七萬一千多名有特殊教育需要的學生，在公營普通中小學讀書。樹仁大學12月18日舉行研討會，校長和醫生討論怎樣支援這些學生。校長表示，公平是給每名學生適合他們的幫助，並發揮學生的強項。",
+            "en": "This school year, more than 71,000 students with special educational needs are studying in public primary and secondary schools. Hong Kong Shue Yan University held a seminar on 18 December, where principals and doctors discussed how to support these students. A principal said fairness means giving each student the help that suits them and helping their strengths shine."
+          },
+          "imageUrl": "images/20261221-7.jpg",
+          "imageCaption": {
+            "zh": "校長、醫生和大學講師討論支援有特殊教育需要學生",
+            "en": "Principals, doctors and university lecturers discuss supporting students with special educational needs"
+          },
+          "topicText": {
+            "zh": "學校支援有特殊需要的學生",
+            "en": "Schools support students with special needs"
+          },
+          "sourceName": "am730",
+          "sourceUrl": "https://www.am730.com.hk/article/1069968"
+        },
+        {
+          "section": "world",
+          "headline": {
+            "zh": "戰爭令石油運輸變得更困難",
+            "en": "War makes oil travel harder"
+          },
+          "body": {
+            "zh": "美國和以色列正與伊朗打仗，戰爭在2月28日開始。伊朗攻擊不使用其指定航線的船隻，因為它想控制霍爾木茲海峽，並反擊美國封鎖伊朗港口。星期日再有兩艘船被擊中，所以油輪不能安全航行，石油也可能令家庭要花更多錢。",
+            "en": "The United States and Israel are at war with Iran, a war that began on February 28. Iran is attacking ships that do not use its authorised routes, because it wants control of the Strait of Hormuz and wants to counter the United States blockade of Iranian ports. Two more ships were hit on Sunday, so oil tankers cannot travel safely and oil can cost families more."
+          },
+          "imageUrl": "images/20261221-8.jpg",
+          "imageCaption": {
+            "zh": "伊朗附近霍爾木茲海峽的船隻（資料圖片）",
+            "en": "Ships in the Strait of Hormuz near Iran (file photo)"
+          },
+          "topicText": {
+            "zh": "戰爭令石油運輸變得更困難",
+            "en": "War makes oil travel harder"
+          },
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss"
+        },
+        {
+          "section": "world",
+          "headline": {
+            "zh": "阿仙奴以3比2擊敗曼聯",
+            "en": "Arsenal beat Manchester United 3-2"
+          },
+          "body": {
+            "zh": "在英格蘭，阿仙奴以3比2擊敗曼聯。阿仙奴在英超榜首保持六分領先。曼聯將會在聯賽榜榜尾過聖誕節。",
+            "en": "Arsenal beat Manchester United 3-2 in England. Arsenal keep a six-point lead at the top of the Premier League. Manchester United will spend Christmas at the bottom of the table."
+          },
+          "imageUrl": "images/20261221-9.jpg",
+          "imageCaption": {
+            "zh": "阿仙奴入球後，曼聯球員般奴費南迪斯的樣子",
+            "en": "Manchester United player Bruno Fernandes after Arsenal scored"
+          },
+          "topicText": {
+            "zh": "阿仙奴以3比2擊敗曼聯",
+            "en": "Arsenal beat Manchester United 3-2"
+          },
+          "sourceName": "Al Jazeera",
+          "sourceUrl": "https://www.aljazeera.com/amp/sports/2026/12/21/manchester-united-relegation-christmas-arsenal-fernandes-pochettino"
+        },
+        {
+          "section": "world",
+          "headline": {
+            "zh": "海狸回來幫助濕地",
+            "en": "Beavers return to help wetlands"
+          },
+          "body": {
+            "zh": "一隻海狸媽媽和牠的三隻小海狸，已經由蘇格蘭搬到英格蘭北約克郡霍華德城堡一個很大的新家。牠們406英畝的家，是歐洲最大的持牌海狸圍欄之一。海狸築水壩減慢水流，幫助濕地，讓很多其他植物和動物也可以在那裏生活。",
+            "en": "A mother beaver and her three young kits have moved from Scotland to a large new home at Castle Howard in North Yorkshire, England. Their 406-acre home is one of the largest licensed beaver enclosures in Europe. Beavers build dams that slow water and help wetlands, so many other plants and animals can live there too."
+          },
+          "imageUrl": "images/20261221-10.jpg",
+          "imageCaption": {
+            "zh": "兩隻海狸在新家的河裏游泳",
+            "en": "Two beavers swim in a river at their new home"
+          },
+          "topicText": {
+            "zh": "海狸回來幫助濕地",
+            "en": "Beavers return to help wetlands"
+          },
+          "sourceName": "BBC",
+          "sourceUrl": "https://d33fn5lypxzr2z.cloudfront.net/news/articles/c6ly7yg24ddwo"
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "stories": [
         {
@@ -954,7 +1179,7 @@
             "en": "School platform eClass breaks, teachers use paper"
           },
           "body": {
-            "zh": "很多學校用的電腦平台eClass被壞人入侵了，約50間學校受影響。老師暫時要用手寫名單點名，又要用紙派通告給家長。eClass說會努力修理，暫定這個星期五恢復正常。",
+            "zh": "很多學校用的電腦平台eClass被壞人入侵了，約50間學校受影響。老師暫時要用手寫名單點名，又要改用紙本通告。eClass說會努力修理，暫定這個星期五恢復正常。",
             "en": "The eClass platform used by many schools was attacked, affecting about 50 schools. Teachers used handwritten lists for attendance and paper notices for parents. eClass is repairing it and hopes to be back to normal this Friday."
           },
           "imageUrl": "images/20261216-2.jpg",
@@ -1157,7 +1382,7 @@
             "en": "School computer platform stops for a day"
           },
           "body": {
-            "zh": "很多學校用的 eClass 電腦平台今天停了全日，因為有人想闖入系統，就是偷偷進去搞亂，要先檢查清楚安不安全。老師暫時不可以用平台點名和出通告，會用其他方法通知家長。檢查好之後，平台就會恢復，就是重新開放給大家用。",
+            "zh": "很多學校用的 eClass 電腦平台今天停了全日，因為有人想闖入系統，就是偷偷進去搞亂，要先檢查清楚安不安全。老師暫時不可以用平台點名和出通告，會用其他方法通知家人。檢查好之後，平台就會恢復，就是重新開放給大家用。",
             "en": "The eClass platform used by many schools stopped for the whole day because someone tried to break into the system, so safety checks were needed. Teachers could not take attendance or send notices on it and used other ways to tell parents. It will reopen after checks."
           },
           "imageUrl": "images/20261215-1.jpeg",
@@ -1838,7 +2063,7 @@
           "zh": "中國香港隊在第20屆亞洲運動會贏得11面金牌、19面銀牌和24面銅牌，一共54面獎牌。金牌數目和獎牌總數都打破香港紀錄。12月20日，運動員代表在沙田馬場出席慶祝和支票頒授儀式。",
           "en": "Hong Kong, China won 11 gold, 19 silver and 24 bronze medals at the 20th Asian Games, 54 medals in all. Both the gold medal count and the total broke Hong Kong records. On 20 December, athlete representatives joined a celebration and cheque presentation at Sha Tin Racecourse."
         },
-        "imageUrl": "images/20261220-1.jpg",
+        "imageUrl": "images/monthly-2.jpg",
         "imageCaption": {
           "zh": "運動員代表和嘉賓在支票頒授儀式上合照。",
           "en": "Athlete representatives and guests pose for a photo at the cheque presentation."
@@ -1854,6 +2079,29 @@
         "date": "2026-12-19",
         "section": "world",
         "headline": {
+          "zh": "韋伯望遠鏡可能看到第一批星星",
+          "en": "Webb telescope may see the first stars"
+        },
+        "body": {
+          "zh": "詹姆斯韋伯太空望遠鏡可能找到宇宙裏第一批星星。它們在一個叫Hebe的小星系裏，那時宇宙只有4億4千萬歲。科學家說，第一批星星很大很光，主要由氫和氦組成。",
+          "en": "The James Webb Space Telescope may have found some of the first stars in the Universe. They are in a small galaxy called Hebe, which existed when the Universe was only 440 million years old. Scientists say these first stars were very big and bright, made mostly of hydrogen and helium."
+        },
+        "imageUrl": "images/monthly-3.jpg",
+        "imageCaption": {
+          "zh": "韋伯望遠鏡拍攝的Hebe星系",
+          "en": "Webb telescope view of galaxy Hebe"
+        },
+        "topicText": {
+          "zh": "韋伯望遠鏡第一批星星",
+          "en": "Webb telescope first stars"
+        },
+        "sourceName": "ESA",
+        "sourceUrl": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form"
+      },
+      {
+        "date": "2026-12-19",
+        "section": "world",
+        "headline": {
           "zh": "斐濟面對嚴重缺水危機",
           "en": "Fiji faces a serious water crisis"
         },
@@ -1861,7 +2109,7 @@
           "zh": "斐濟是太平洋一個島國，現在面對嚴重缺水危機。強烈厄爾尼諾令當地很少下雨，造成乾旱，各島都缺水。乾旱天氣預計會繼續，大家要珍惜每一滴水。",
           "en": "Fiji, a Pacific island country, is suffering a serious water crisis. A strong El Niño has brought very little rain, causing drought and water shortages across the islands. The dry weather is expected to continue, so people must save every drop of water."
         },
-        "imageUrl": "images/20261219-9fiji.jpg",
+        "imageUrl": "images/monthly-4.jpg",
         "imageCaption": {
           "zh": "斐濟乾旱下的乾土地",
           "en": "Dry land in drought-hit Fiji"
@@ -1874,6 +2122,29 @@
         "sourceUrl": "https://www.cnn.com/2026/12/16/climate/fiji-water-el-nino-drought-crisis?cid=external-feeds_iluminar_meta"
       },
       {
+        "date": "2026-12-21",
+        "section": "world",
+        "headline": {
+          "zh": "戰爭令石油運輸變得更困難",
+          "en": "War makes oil travel harder"
+        },
+        "body": {
+          "zh": "美國和以色列正與伊朗打仗，戰爭在2月28日開始。伊朗攻擊不使用其指定航線的船隻，因為它想控制霍爾木茲海峽，並反擊美國封鎖伊朗港口。星期日再有兩艘船被擊中，所以油輪不能安全航行，石油也可能令家庭要花更多錢。",
+          "en": "The United States and Israel are at war with Iran, a war that began on February 28. Iran is attacking ships that do not use its authorised routes, because it wants control of the Strait of Hormuz and wants to counter the United States blockade of Iranian ports. Two more ships were hit on Sunday, so oil tankers cannot travel safely and oil can cost families more."
+        },
+        "imageUrl": "images/monthly-5.jpg",
+        "imageCaption": {
+          "zh": "伊朗附近霍爾木茲海峽的船隻（資料圖片）",
+          "en": "Ships in the Strait of Hormuz near Iran (file photo)"
+        },
+        "topicText": {
+          "zh": "戰爭令石油運輸變得更困難",
+          "en": "War makes oil travel harder"
+        },
+        "sourceName": "Al Jazeera",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss"
+      },
+      {
         "date": "2026-12-15",
         "section": "hk",
         "headline": {
@@ -1884,7 +2155,7 @@
           "zh": "衞生署說，一般不建議小學生用社交媒體，即是網上和人聊天、分享相片的平台。6至18歲小朋友用電子屏幕玩，每天要少於2小時。每天日間要去戶外最少2小時，幫助保護眼睛，預防近視。",
           "en": "The Department of Health says primary students should generally not use social media. Children aged 6 to 18 should use screens for fun less than 2 hours a day, and spend at least 2 hours outdoors in daytime to protect their eyes."
         },
-        "imageUrl": "images/20261215-2.jpg",
+        "imageUrl": "images/monthly-6.jpg",
         "imageCaption": {
           "zh": "衞生署公布兒童使用電子屏幕健康建議（政府新聞處圖片）",
           "en": "Health advice on children's screen use (government photo)"
@@ -1897,50 +2168,27 @@
         "sourceUrl": "https://www.info.gov.hk/gia/general/202612/15/P2026121500454.htm"
       },
       {
-        "date": "2026-12-20",
+        "date": "2026-12-13",
         "section": "hk",
         "headline": {
-          "zh": "六歲女童感染流感入院",
-          "en": "Six-year-old girl in hospital with flu"
+          "zh": "銘記歷史，珍愛和平",
+          "en": "Remember history, cherish peace"
         },
         "body": {
-          "zh": "衞生防護中心12月20日錄得一宗兒童感染流感嚴重個案，一名六歲女童正在醫院接受治療。她沒有接種季節性流感疫苗，香港的流感活躍程度最近有所回升。中心呼籲大家不要輕視流感，盡快接種季節性流感疫苗，保護自己和其他人的健康。",
-          "en": "On 20 December, health officials recorded a serious flu case in a child. A six-year-old girl is being treated in hospital. She had not had the seasonal flu vaccine, and flu activity in Hong Kong has risen again. Officials urge everyone not to take flu lightly and to get vaccinated soon to protect themselves and others."
+          "zh": "今天是南京大屠殺死難者國家公祭日。香港很多學生和老師參加悼念活動，默哀和獻花。大家記住歷史，也要珍惜和平。",
+          "en": "Today is the National Memorial Day for the victims of the Nanjing Massacre. Many students and teachers in Hong Kong joined memorial activities, stood in silence and laid flowers. We remember history and cherish peace."
         },
         "imageUrl": null,
         "imageCaption": {
-          "zh": "流感疫苗可以保護小朋友。",
-          "en": "A flu vaccine can protect children."
+          "zh": "學生悼念暨教育活動",
+          "en": "Students at a memorial activity"
         },
         "topicText": {
-          "zh": "六歲女童感染流感入院",
-          "en": "Child flu case"
+          "zh": "國家公祭日",
+          "en": "Remember history, cherish peace"
         },
-        "sourceName": "香港01",
-        "sourceUrl": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60423995/6%E6%AD%B2%E5%A5%B3%E7%AB%A5%E6%9F%93%E7%94%B2%E6%B5%81%E4%BD%B5%E7%99%BC%E8%85%A6%E7%97%85%E8%AE%8A-%E6%83%85%E6%B3%81%E5%8D%B1%E6%AE%86%E7%95%99%E9%86%ABpicu-%E6%9C%AC%E6%B5%81%E6%84%9F%E5%AD%A3%E7%B4%AF%E8%A8%885%E7%AB%A5%E4%BA%A1"
-      },
-      {
-        "date": "2026-12-20",
-        "section": "world",
-        "headline": {
-          "zh": "一艘船運送700公噸援助物資到加沙",
-          "en": "A ship takes 700 tonnes of aid to Gaza"
-        },
-        "body": {
-          "zh": "塞浦路斯星期日表示，一批700公噸的新援助物資正在運往加沙。物資包括食物、藥物、醫療設備和搭建臨時住所的材料，送給當地家庭。加沙許多人因為戰爭需要幫助。塞浦路斯和其他國家正與聯合國合作，用船運送這些物資。",
-          "en": "Cyprus said on Sunday that a new shipment of 700 tonnes of aid is on its way to Gaza. It carries food, medicine, medical equipment and shelter materials for families there. Many people in Gaza need help because of the war. Cyprus and other countries are working with the United Nations to send the aid by sea."
-        },
-        "imageUrl": "images/20261220-8.jpg",
-        "imageCaption": {
-          "zh": "資料圖片：海邊的援助物資。",
-          "en": "File photo: aid supplies by the sea."
-        },
-        "topicText": {
-          "zh": "一艘船運送700公噸援助物資到加沙",
-          "en": "A ship takes 700 tonnes of aid to Gaza"
-        },
-        "sourceName": "Cyprus Mail via UA.NEWS",
-        "sourceUrl": "https://ua.news/en/dovkolo-svitu/kipr-doluchivsia-do-postachannia-700-tonn-dopomogi-dlia-gazi-cyprus-mail"
+        "sourceName": "紫荊網",
+        "sourceUrl": null
       },
       {
         "date": "2026-12-16",
@@ -1950,10 +2198,10 @@
           "en": "School platform eClass breaks, teachers use paper"
         },
         "body": {
-          "zh": "很多學校用的電腦平台eClass被壞人入侵了，約50間學校受影響。老師暫時要用手寫名單點名，又要用紙派通告給家長。eClass說會努力修理，暫定這個星期五恢復正常。",
-          "en": "The eClass platform used by many schools was attacked, affecting about 50 schools. Teachers used handwritten lists for attendance and paper notices for parents. eClass is repairing it and hopes to be back to normal this Friday."
+          "zh": "很多學校用的電腦平台eClass被壞人入侵了，約50間學校受影響。老師暫時要用手寫名單點名，又要改用紙本通告。eClass說會努力修理，暫定這個星期五恢復正常。",
+          "en": "The eClass platform used by many schools was attacked, affecting about 50 schools. Teachers used handwritten lists for attendance and paper notices for families. eClass is repairing it and hopes to be back to normal this Friday."
         },
-        "imageUrl": "images/20261216-2.jpg",
+        "imageUrl": "images/monthly-8.jpg",
         "imageCaption": {
           "zh": "eClass未能正常運作的畫面",
           "en": "eClass not working properly"
@@ -1966,73 +2214,50 @@
         "sourceUrl": "https://www.am730.com.hk/article/1069415"
       },
       {
-        "date": "2026-12-17",
-        "section": "hk",
+        "date": "2026-12-18",
+        "section": "world",
         "headline": {
-          "zh": "首批非遺傳承人公布",
-          "en": "First intangible heritage bearers announced"
+          "zh": "美國發現一種細小新動物",
+          "en": "A tiny new animal is found in America"
         },
         "body": {
-          "zh": "香港公布首批非物質文化遺產傳承人，有21個人和15個群體。非遺不是建築物，而是手藝和節日傳統，例如粵劇、長洲太平清醮、大坑舞火龍和港式奶茶。傳承人會將學會的本領教給下一代，讓傳統繼續下去。",
-          "en": "Hong Kong announced its first intangible cultural heritage bearers: 21 people and 15 groups. Intangible heritage is skills and festival traditions, like Cantonese opera, Cheung Chau Bun Festival, Tai Hang fire dragon dance and Hong Kong milk tea. Bearers teach the next generation so traditions continue."
+          "zh": "科學家在美國科羅拉多州的山裏發現一種新鼩鼱。鼩鼱是很小、有一點像老鼠的動物。牠的名字意思是細小，是那裏80多年來第一種新發現的陸地哺乳動物。",
+          "en": "Scientists found a new kind of shrew in the mountains of Colorado, in the United States. A shrew is a very small animal that looks a little like a mouse. Its name means tiny, and it is the first new land mammal found there in more than 80 years."
         },
-        "imageUrl": "images/20261217-7.jpg",
+        "imageUrl": "images/monthly-9.jpg",
         "imageCaption": {
-          "zh": "非遺傳承",
-          "en": "Passing on intangible heritage"
+          "zh": "新鼩鼱細小頭骨的特寫，旁邊有比例尺",
+          "en": "A close-up of the tiny skull of the new shrew, with a scale bar"
         },
         "topicText": {
-          "zh": "非遺傳承",
-          "en": "First intangible heritage bearers announced"
+          "zh": "美國發現一種細小新動物",
+          "en": "A tiny new animal is found in America"
         },
-        "sourceName": "政府新聞網",
-        "sourceUrl": "http://www.news.gov.hk/chi/2026/12/20261216/20261216_165540_625.html"
+        "sourceName": "CNN",
+        "sourceUrl": "https://www.cnn.com/2026/12/17/science/shrew-new-land-mammal?cid=external-feeds_iluminar_meta"
       },
       {
         "date": "2026-12-18",
         "section": "hk",
         "headline": {
-          "zh": "海關在船上發現30隻活龜",
-          "en": "Customs finds 30 live turtles on boats"
+          "zh": "惜水學堂頒獎，小魚幫忙驗水",
+          "en": "Water-saving awards, little fish help test water"
         },
         "body": {
-          "zh": "海關人員檢查兩艘由香港去澳門的船，發現30隻懷疑是瀕危品種的活龜。瀕危即是這種動物很少，要特別保護，不可以隨便買賣或運送。海關會檢查船隻和包裹，保護這些小動物。",
-          "en": "Customs officers checked two boats going from Hong Kong to Macau and found 30 live turtles believed to be endangered. Endangered means there are very few left and they need special protection. Customs checks boats and parcels to protect these animals."
+          "zh": "水務署今日舉行「惜水學堂」頒獎禮，頒發超過240個獎，表揚努力節約用水的小朋友和老師。全港已有超過460間小學參加這個計劃。原來小小的斑馬魚也會幫忙監測水質，牠的胚胎更曾經上太空做實驗。",
+          "en": "The Water Supplies Department held its Cherish Water Campus awards today, giving over 240 prizes to children and teachers who save water. Over 460 primary schools have joined. Tiny zebrafish also help monitor water quality, and their embryos once went to space for experiments."
         },
-        "imageUrl": "images/20261218-5.jpg",
+        "imageUrl": "images/monthly-10.jpg",
         "imageCaption": {
-          "zh": "海關檢獲的部分物品，政府新聞處照片",
-          "en": "Some seized items, government photo"
+          "zh": "嘉賓和參加者在「惜水學堂」頒獎禮台上合照",
+          "en": "Guests and participants at the awards ceremony"
         },
         "topicText": {
-          "zh": "海關在船上發現30隻活龜",
-          "en": "Customs finds 30 live turtles on boats"
+          "zh": "惜水學堂頒獎，小魚幫忙驗水",
+          "en": "Water-saving awards, little fish help test water"
         },
-        "sourceName": "RTHK 香港電台",
-        "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1881925-20261217.htm"
-      },
-      {
-        "date": "2026-12-14",
-        "section": "world",
-        "headline": {
-          "zh": "兒童成為主角",
-          "en": "Children take centre stage"
-        },
-        "body": {
-          "zh": "聯合國兒童基金會（UNICEF）是聯合國幫助世界各地兒童的組織，已經成立80年。12月11日，兒童和青少年在它的生日會議上發言。",
-          "en": "UNICEF is a United Nations group that helps children around the world. It turned 80 years old. On 11 December, children and young people spoke at its birthday meeting."
-        },
-        "imageUrl": "images/20261214-9.png",
-        "imageCaption": {
-          "zh": "兒童發表意見",
-          "en": "Children speak up"
-        },
-        "topicText": {
-          "zh": "兒童發表意見",
-          "en": "Children take centre stage"
-        },
-        "sourceName": "UN News",
-        "sourceUrl": "https://news.un.org/en/story/2026/12/1168992"
+        "sourceName": "政府新聞網",
+        "sourceUrl": "https://www.info.gov.hk/gia/general/202612/18/P2026121600261.htm"
       }
     ]
   }
