@@ -4,7 +4,7 @@ const UI = {
   zh: {
     title: "小朋友新聞台",
     subtitle: "每日香港和世界新聞，簡單易懂",
-    speakerBanner: "🕗 新聞每日晚上8點更新 · 🔊 聽新聞前，請先打開喇叭，關閉靜音",
+    speakerBanner: "🕗 新聞每日晚上8點更新\n🔊 聽新聞前，請先打開喇叭，關閉靜音",
     date: "日期",
     hk: "香港新聞",
     world: "世界新聞",
@@ -26,7 +26,7 @@ const UI = {
   en: {
     title: "Kids News",
     subtitle: "Daily Hong Kong and world news, made simple",
-    speakerBanner: "🕗 News updates daily at 8pm · 🔊 Turn on your speaker and turn off silent mode",
+    speakerBanner: "🕗 News updates daily at 8pm\n🔊 Turn on your speaker and turn off silent mode",
     date: "Date",
     hk: "Hong Kong News",
     world: "World News",

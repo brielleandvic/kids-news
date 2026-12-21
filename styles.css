@@ -143,4 +143,4 @@ figcaption{clear:both}
 #monthly-heading{scroll-margin-top:70px}
 #lead{scroll-margin-top:70px}
 
-.speaker-banner{max-width:1080px;margin:6px auto 0;padding:5px 10px;background:#fff8e1;color:#6b5200;border:1px solid #f0d48a;border-radius:999px;font-weight:600;font-size:.85rem;text-align:center;box-sizing:border-box;width:fit-content;max-width:calc(100% - 24px)}
+.speaker-banner{white-space:pre-line;line-height:1.5;max-width:1080px;margin:6px auto 0;padding:5px 10px;background:#fff8e1;color:#6b5200;border:1px solid #f0d48a;border-radius:999px;font-weight:600;font-size:.85rem;text-align:center;box-sizing:border-box;width:fit-content;max-width:calc(100% - 24px)}
