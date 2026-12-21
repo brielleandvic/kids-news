@@ -4,8 +4,7 @@ const UI = {
   zh: {
     title: "小朋友新聞台",
     subtitle: "每日香港和世界新聞，簡單易懂",
-    speakerBanner: "🔊 聽新聞前，請先打開喇叭，關閉靜音",
-    updateNote: "🕗 新聞每日晚上8點更新",
+    speakerBanner: "🕗 新聞每日晚上8點更新 · 🔊 聽新聞前，請先打開喇叭，關閉靜音",
     date: "日期",
     hk: "香港新聞",
     world: "世界新聞",
@@ -27,8 +26,7 @@ const UI = {
   en: {
     title: "Kids News",
     subtitle: "Daily Hong Kong and world news, made simple",
-    speakerBanner: "🔊 Turn on your speaker and turn off silent mode before listening",
-    updateNote: "🕗 News updates daily at 8pm",
+    speakerBanner: "🕗 News updates daily at 8pm · 🔊 Turn on your speaker and turn off silent mode",
     date: "Date",
     hk: "Hong Kong News",
     world: "World News",
@@ -265,7 +263,6 @@ function render() {
   $("site-title").textContent = ui.title;
   $("site-subtitle").textContent = ui.subtitle;
   $("speaker-banner").textContent = ui.speakerBanner;
-  $("update-note").textContent = ui.updateNote;
   $("date-label-text").textContent = ui.date;
   $("hk-heading").textContent = ui.hk;
   $("world-heading").textContent = ui.world;
