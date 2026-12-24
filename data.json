@@ -1,6 +1,231 @@
 {
  "editions": [
   {
+   "date": "2026-12-24",
+   "stories": [
+    {
+     "section": "hk",
+     "headline": {
+      "zh": "梁文洛首次進入飛鏢世界賽第三圈",
+      "en": "Hong Kong darts player reaches World Championship third round for first time"
+     },
+     "body": {
+      "zh": "香港選手梁文洛在英國倫敦參加世界飛鏢錦標賽。他以3比2勝出英格蘭選手活侯斯，成為第一位進入第三圈的香港選手。第三圈是剩下32位選手比賽的一輪，他也是這一輪唯一的亞洲代表。",
+      "en": "A Hong Kong player is taking part in the World Darts Championship in London, England. He beat an England player 3-2 and became the first Hong Kong player to reach the third round. The third round is when 32 players are left, and he is the only Asian player in this round."
+     },
+     "imageUrl": "images/20261224-1.jpg",
+     "imageCaption": {
+      "zh": "香港飛鏢選手梁文洛在世界錦標賽晉身第三圈。",
+      "en": "A Hong Kong darts player reaches the third round of the World Championship."
+     },
+     "topicText": {
+      "zh": "梁文洛首次進入飛鏢世界賽第三圈",
+      "en": "Hong Kong darts player reaches World Championship third round for first time"
+     },
+     "sourceName": "am730",
+     "sourceUrl": "https://www.am730.com.hk/article/1070915"
+    },
+    {
+     "section": "hk",
+     "headline": {
+      "zh": "海洋公園摩天塔平安夜重新開放",
+      "en": "Ocean Park tower reopens on Christmas Eve"
+     },
+     "body": {
+      "zh": "海洋公園的海洋摩天塔在平安夜重新開放。調查發現，上月突然吹來的強烈陣風啟動了自動安全系統，設施沒有機件故障。園方把停運風速由每小時64公里收緊至41公里，大風時會更早暫停。",
+      "en": "Ocean Park's Ocean Park Tower reopened on Christmas Eve. An investigation found that a sudden strong gust of wind last month set off the automatic safety system, and the ride had no mechanical fault. The park has lowered the wind speed for stopping the ride from 64 kilometres per hour to 41, so it will pause earlier in strong wind."
+     },
+     "imageUrl": "images/20261224-2.jpg",
+     "imageCaption": {
+      "zh": "資料圖片：海洋公園的海洋摩天塔。",
+      "en": "File photo: the Ocean Park Tower at Ocean Park."
+     },
+     "topicText": {
+      "zh": "海洋公園摩天塔平安夜重新開放",
+      "en": "Ocean Park tower reopens on Christmas Eve"
+     },
+     "sourceName": "香港01",
+     "sourceUrl": "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60425346/%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9C%92%E6%91%A9%E5%A4%A9%E5%A1%94%E5%81%9C%E9%81%8B%E9%80%BE%E6%9C%88%E5%B9%B3%E5%AE%89%E5%A4%A9%E9%87%8B-%E8%AA%BF%E6%9F%A5-%E5%BC%B7%E9%A2%A8%E8%A7%B8%E7%99%BC%E9%98%B2%E8%AD%B7%E7%B3%BB%E7%B5%B1%E8%87%B4%E5%81%9C"
+    },
+    {
+     "section": "hk",
+     "headline": {
+      "zh": "香港進入冬季流感季節",
+      "en": "Hong Kong enters winter flu season"
+     },
+     "body": {
+      "zh": "香港已進入冬季流感季節，流感活躍程度連續四星期上升。衞生防護中心預計，未來幾星期流感會進一步上升，高水平可能持續至農曆新年。兒童和長者應盡快接種流感疫苗，大家也要保持良好衞生。",
+      "en": "Hong Kong has entered the winter flu season, and flu activity has risen for four weeks in a row. The Centre for Health Protection expects flu to rise further in the coming weeks, and high levels may last until Lunar New Year. Children and older people should get a flu vaccine soon, and everyone should keep good hygiene."
+     },
+     "imageUrl": "images/20261224-3.jpg",
+     "imageCaption": {
+      "zh": "資料圖片：衞生防護中心提醒市民預防呼吸道疾病。",
+      "en": "File photo: the Centre for Health Protection reminds people to prevent respiratory illnesses."
+     },
+     "topicText": {
+      "zh": "香港進入冬季流感季節",
+      "en": "Hong Kong enters winter flu season"
+     },
+     "sourceName": "am730",
+     "sourceUrl": "https://www.am730.com.hk/article/1070869"
+    },
+    {
+     "section": "hk",
+     "headline": {
+      "zh": "警方檢獲17張偽造演唱會門票",
+      "en": "Police seize 17 fake concert tickets"
+     },
+     "body": {
+      "zh": "警方檢獲17張偽造演唱會門票，假門票上還有錯別字。偽造就是假冒真門票，買到假門票的人可能不能入場。警方提醒大家從官方途徑買票，不要向陌生人買票。",
+      "en": "Police seized 17 fake concert tickets, and the fake tickets even had wrong words on them. Fake means pretending to be real, and people who buy fake tickets may not be allowed in. Police remind everyone to buy tickets through official channels and not from strangers."
+     },
+     "imageUrl": "images/20261224-4.jpg",
+     "imageCaption": {
+      "zh": "資料圖片：警方展示檢獲的偽造演唱會門票。",
+      "en": "File photo: police show the fake concert tickets they seized."
+     },
+     "topicText": {
+      "zh": "警方檢獲17張偽造演唱會門票",
+      "en": "Police seize 17 fake concert tickets"
+     },
+     "sourceName": "香港01",
+     "sourceUrl": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60425539/%E8%AD%A6%E6%8B%98119%E4%BA%BA%E6%B6%89-1-2%E5%84%84%E9%A8%99%E6%AC%BE-%E9%AB%98%E4%BB%BF%E6%BC%94%E5%94%B1%E6%9C%83%E9%96%80%E7%A5%A8%E9%BB%A8%E5%82%99%E7%B4%AB%E5%A4%96%E5%85%89%E7%87%88%E9%97%9C%E9%A3%9B%E5%8D%9A%E4%BF%A1%E4%BB%BB"
+    },
+    {
+     "section": "hk",
+     "headline": {
+      "zh": "義工陪小朋友慶祝聖誕",
+      "en": "Volunteers celebrate Christmas with children"
+     },
+     "body": {
+      "zh": "聖誕節將至，義工舉辦多項節日活動，陪伴兒童、長者和家庭慶祝。超過500位小朋友參加「聖誕定向大冒險」，在挑戰中一起玩樂。義工也為兒童準備禮物包，分享節日歡樂。",
+      "en": "As Christmas approaches, volunteers held festive activities to celebrate with children, older people and families. More than 500 children joined a Christmas orienteering adventure and played together in the challenges. Volunteers also prepared gift packs for children to share the joy of the festival."
+     },
+     "imageUrl": "images/20261224-5.jpg",
+     "imageCaption": {
+      "zh": "義工透過節慶活動，與兒童、長者和家庭分享歡樂。",
+      "en": "Volunteers share joy with children, older people and families through festive activities."
+     },
+     "topicText": {
+      "zh": "義工陪小朋友慶祝聖誕",
+      "en": "Volunteers celebrate Christmas with children"
+     },
+     "sourceName": "am730",
+     "sourceUrl": "https://www.am730.com.hk/article/1070947"
+    },
+    {
+     "section": "hk",
+     "headline": {
+      "zh": "香港金牛籃球隊主場連贏兩場",
+      "en": "Hong Kong basketball team wins two home games in a row"
+     },
+     "body": {
+      "zh": "香港金牛籃球隊在啟德主場以82比77擊敗合肥狂風，連續贏了兩場主場比賽。董健攻入22分，是全隊得分最高的球員。球隊星期六會再在啟德比賽，迎戰重慶蘇科雄獅。",
+      "en": "Hong Kong's basketball team beat a team from Hefei 82-77 at their Kai Tak home court, winning two home games in a row. One player scored 22 points, the most on the team. The team will play again at Kai Tak on Saturday against a team from Chongqing."
+     },
+     "imageUrl": "images/20261224-6.jpg",
+     "imageCaption": {
+      "zh": "香港金牛籃球隊在啟德主場比賽。",
+      "en": "Hong Kong's basketball team plays at its Kai Tak home court."
+     },
+     "topicText": {
+      "zh": "香港金牛籃球隊主場連贏兩場",
+      "en": "Hong Kong basketball team wins two home games in a row"
+     },
+     "sourceName": "am730",
+     "sourceUrl": "https://www.am730.com.hk/article/1070922"
+    },
+    {
+     "section": "hk",
+     "headline": {
+      "zh": "五個泳灘水質良好",
+      "en": "Five beaches have good water quality"
+     },
+     "body": {
+      "zh": "環境保護署公布六個全年開放泳灘的最新水質等級。五個泳灘水質良好，評為一級；銀線灣泳灘水質一般，評為二級。大雨後水質可能受影響，大家應避免在大雨後三天內游泳。",
+      "en": "The Environmental Protection Department announced the latest water quality grades for six beaches that open all year. Five beaches have good water quality and are graded Grade 1, while Silverstrand Beach is fair and graded Grade 2. Water quality may be affected after heavy rain, so people should avoid swimming within three days after heavy rain."
+     },
+     "imageUrl": null,
+     "imageCaption": {
+      "zh": "海灘水質",
+      "en": "Beach water quality"
+     },
+     "topicText": {
+      "zh": "海灘水質",
+      "en": "Beach water quality"
+     },
+     "sourceName": "政府新聞網",
+     "sourceUrl": "https://www.info.gov.hk/gia/general/202612/24/P2026122400400.htm"
+    },
+    {
+     "section": "world",
+     "headline": {
+      "zh": "肯尼亞已無伊波拉病例",
+      "en": "Kenya is free of Ebola"
+     },
+     "body": {
+      "zh": "肯尼亞已經42天沒有新的伊波拉病例。衞生領袖說，肯尼亞現在已無伊波拉。伊波拉是一種嚴重疾病，所以衞生工作人員會繼續小心觀察。",
+      "en": "Kenya has had no new Ebola cases for 42 days. Health leaders say the country is now Ebola-free. Ebola is a serious illness, so health workers will keep watching carefully."
+     },
+     "imageUrl": "images/20261224-8.jpg",
+     "imageCaption": {
+      "zh": "肯尼亞衞生領袖宣布伊波拉疫情結束。",
+      "en": "Kenya's health leader declares the end of the Ebola outbreak."
+     },
+     "topicText": {
+      "zh": "肯尼亞已無伊波拉病例",
+      "en": "Kenya is free of Ebola"
+     },
+     "sourceName": "Al Jazeera",
+     "sourceUrl": "https://www.aljazeera.com/amp/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry"
+    },
+    {
+     "section": "world",
+     "headline": {
+      "zh": "日本聖誕吃炸雞和蛋糕",
+      "en": "Christmas chicken and cake in Japan"
+     },
+     "body": {
+      "zh": "日本很多家庭在聖誕節吃炸雞。他們也會吃士多啤梨忌廉蛋糕，那是一種有忌廉和士多啤梨的軟蛋糕。在日本，聖誕節是工作日，不是公眾假期。",
+      "en": "Many families in Japan eat fried chicken at Christmas. They also enjoy strawberry shortcake, a soft cake with cream and strawberries. Christmas Day is a work day in Japan, not a public holiday."
+     },
+     "imageUrl": "images/20261224-9.jpg",
+     "imageCaption": {
+      "zh": "有忌廉和士多啤梨的士多啤梨忌廉蛋糕。",
+      "en": "Slices of strawberry shortcake with cream and strawberries."
+     },
+     "topicText": {
+      "zh": "日本聖誕吃炸雞和蛋糕",
+      "en": "Christmas chicken and cake in Japan"
+     },
+     "sourceName": "BBC",
+     "sourceUrl": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "section": "world",
+     "headline": {
+      "zh": "好奇號火星車打破紀錄",
+      "en": "Curiosity rover breaks a Mars record"
+     },
+     "body": {
+      "zh": "美國太空總署的好奇號火星車已經在火星工作了5112個火星日。一個火星日比地球的一天稍長。好奇號拍了一張自拍照，仍然在收集科學資料。",
+      "en": "NASA's Curiosity rover has worked on Mars for 5,112 Martian days. A Martian day is a little longer than a day on Earth. Curiosity took a selfie and is still collecting science information."
+     },
+     "imageUrl": "images/20261224-10.jpg",
+     "imageCaption": {
+      "zh": "好奇號火星車在火星一個山谷自拍。",
+      "en": "The Curiosity rover takes a selfie in a valley on Mars."
+     },
+     "topicText": {
+      "zh": "好奇號火星車打破紀錄",
+      "en": "Curiosity rover breaks a Mars record"
+     },
+     "sourceName": "NASA",
+     "sourceUrl": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-23",
    "stories": [
     {
@@ -2503,29 +2728,6 @@
     "date": "2026-12-23"
    },
    {
-    "section": "world",
-    "headline": {
-     "zh": "歐洲計劃擁有自己的太空人火箭",
-     "en": "Europe plans its own astronaut rockets"
-    },
-    "body": {
-     "zh": "歐洲領袖投票制定擁有自己太空火箭的計劃。將來，歐洲太空人可以乘坐這些火箭前往太空，甚至前往月球。他們將在兩年後決定這個大計劃是否真的開始。",
-     "en": "Leaders in Europe voted to make a plan for their own space rockets. One day, European astronauts could fly to space and even to the Moon in these rockets. They will decide in two years if the big plan will really start."
-    },
-    "imageUrl": "images/monthly-2.jpg",
-    "imageCaption": {
-     "zh": "示意圖：太空人和登月器在月球上",
-     "en": "Illustration: astronauts and a lander on the Moon"
-    },
-    "topicText": {
-     "zh": "歐洲計劃擁有自己的太空人火箭",
-     "en": "Europe plans its own astronaut rockets"
-    },
-    "sourceName": "BBC",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-16"
-   },
-   {
     "section": "hk",
     "headline": {
      "zh": "香港亞運隊贏得54面獎牌",
@@ -2535,7 +2737,7 @@
      "zh": "中國香港隊在第20屆亞洲運動會贏得11面金牌、19面銀牌和24面銅牌，一共54面獎牌。金牌數目和獎牌總數都打破香港紀錄。12月20日，運動員代表在沙田馬場出席慶祝和支票頒授儀式。",
      "en": "Hong Kong, China won 11 gold, 19 silver and 24 bronze medals at the 20th Asian Games, 54 medals in all. Both the gold medal count and the total broke Hong Kong records. On 20 December, athlete representatives joined a celebration and cheque presentation at Sha Tin Racecourse."
     },
-    "imageUrl": "images/monthly-3.jpg",
+    "imageUrl": "images/monthly-2.jpg",
     "imageCaption": {
      "zh": "運動員代表和嘉賓在支票頒授儀式上合照。",
      "en": "Athlete representatives and guests pose for a photo at the cheque presentation."
@@ -2549,121 +2751,6 @@
     "date": "2026-12-20"
    },
    {
-    "section": "hk",
-    "headline": {
-     "zh": "學生用電子屏幕不要太久",
-     "en": "Students should not use screens for too long"
-    },
-    "body": {
-     "zh": "衞生署報告指出，許多學生每天用電子屏幕娛樂兩小時或以上。6歲至18歲兒童每天用電子屏幕娛樂，應該少於兩小時，學習時也要定時休息。每使用屏幕20分鐘，可以遠望景物休息20秒，幫助保護眼睛。",
-     "en": "A Department of Health report says many students use electronic screens for fun for two hours or more every day. Children aged 6 to 18 should use screens for fun for less than two hours a day, and take regular breaks when studying. After every 20 minutes of screen use, look at something far away for 20 seconds to help protect your eyes."
-    },
-    "imageUrl": "images/monthly-4.jpg",
-    "imageCaption": {
-     "zh": "衞生署呼籲2至5歲兒童每日使用電子屏幕宜限於1小時內",
-     "en": "The Department of Health advises children aged 2 to 5 to use screens for no more than one hour a day"
-    },
-    "topicText": {
-     "zh": "學生用電子屏幕不要太久",
-     "en": "Students should not use screens for too long"
-    },
-    "sourceName": "am730",
-    "sourceUrl": "https://www.am730.com.hk/article/1069416",
-    "date": "2026-12-21"
-   },
-   {
-    "section": "hk",
-    "headline": {
-     "zh": "香港太空人黎家盈明年有機會回香港",
-     "en": "Hong Kong astronaut Lai Ka-ying may visit home next year"
-    },
-    "body": {
-     "zh": "黎家盈是香港首位女太空人，已經平安回到地球。她現在休息和接受醫學檢查。政府說，她明年有機會回香港。",
-     "en": "Lai Ka-ying is Hong Kong's first female astronaut and has returned safely to Earth. She is resting and having medical checks. The government says she may visit Hong Kong next year."
-    },
-    "imageUrl": null,
-    "imageCaption": {
-     "zh": "黎家盈回到地球",
-     "en": "Lai Ka-ying returns to Earth"
-    },
-    "topicText": {
-     "zh": "香港太空人黎家盈",
-     "en": "Hong Kong astronaut Lai Ka-ying may visit home next year"
-    },
-    "sourceName": "大公文匯網",
-    "sourceUrl": null,
-    "date": "2026-12-13"
-   },
-   {
-    "section": "world",
-    "headline": {
-     "zh": "NASA衛星27年後說再見",
-     "en": "NASA satellite says goodbye after 27 years"
-    },
-    "body": {
-     "zh": "美國太空總署的Terra衛星觀看地球差不多27年。衛星是圍繞地球飛行和拍照的機器。Terra在11月30日拍了最後一張密西西比河三角洲照片，科學家還可以用它的照片了解陸地和海洋如何改變。",
-     "en": "NASA's Terra satellite watched Earth for almost 27 years. A satellite is a machine that flies around Earth and takes pictures. Terra took its last picture of the Mississippi River Delta on 30 November, and scientists can still use its pictures to learn how land and sea change."
-    },
-    "imageUrl": "images/monthly-6.jpg",
-    "imageCaption": {
-     "zh": "Terra最後拍攝的海岸和密西西比河三角洲",
-     "en": "Terra's final picture of the coast and Mississippi Delta"
-    },
-    "topicText": {
-     "zh": "NASA衛星27年後說再見",
-     "en": "NASA satellite says goodbye after 27 years"
-    },
-    "sourceName": "NASA",
-    "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-    "date": "2026-12-17"
-   },
-   {
-    "section": "hk",
-    "headline": {
-     "zh": "小學生不要用社交媒體",
-     "en": "Primary students should not use social media"
-    },
-    "body": {
-     "zh": "衞生署說，一般不建議小學生用社交媒體，即是網上和人聊天、分享相片的平台。6至18歲小朋友用電子屏幕玩，每天要少於2小時。每天日間要去戶外最少2小時，幫助保護眼睛，預防近視。",
-     "en": "The Department of Health says primary students should generally not use social media. Children aged 6 to 18 should use screens for fun less than 2 hours a day, and spend at least 2 hours outdoors in daytime to protect their eyes."
-    },
-    "imageUrl": "images/monthly-7.jpg",
-    "imageCaption": {
-     "zh": "衞生署公布兒童使用電子屏幕健康建議（政府新聞處圖片）",
-     "en": "Health advice on children's screen use (government photo)"
-    },
-    "topicText": {
-     "zh": "小學生不要用社交媒體",
-     "en": "Primary students should not use social media"
-    },
-    "sourceName": "政府新聞網",
-    "sourceUrl": "https://www.info.gov.hk/gia/general/202612/15/P2026121500454.htm",
-    "date": "2026-12-15"
-   },
-   {
-    "section": "hk",
-    "headline": {
-     "zh": "紅磡將有5000架無人機表演",
-     "en": "5,000 drones will light up Hung Hom"
-    },
-    "body": {
-     "zh": "香港紅磡新海濱在12月30日和明年1月1日晚上，各有兩場無人機表演。每場會有5000架無人機一起飛上維多利亞港夜空，這是香港首次用這樣多無人機表演。無人機是沒有人坐在裏面的小飛機，它們的燈光可以在夜空做出圖案，迎接新一年。",
-     "en": "Hung Hom's new harbourfront will have two drone shows on the evenings of 30 December and 1 January. Each show will send 5,000 drones into the night sky over Victoria Harbour, the most ever used in a Hong Kong show. Drones are small flying machines with nobody inside, and their lights can make pictures in the sky to welcome the new year."
-    },
-    "imageUrl": "images/monthly-8.jpg",
-    "imageCaption": {
-     "zh": "示意圖：很多無人機在紅磡海濱夜空用燈光做出圖案。",
-     "en": "Illustration: many drones make light pictures over Hung Hom harbourfront."
-    },
-    "topicText": {
-     "zh": "紅磡將有5000架無人機表演",
-     "en": "Drone show in Hung Hom"
-    },
-    "sourceName": "紫荊網",
-    "sourceUrl": "https://bau.com.hk/web/article/1584332495620763648/web/content_1584332495620763648.html",
-    "date": "2026-12-20"
-   },
-   {
     "section": "world",
     "headline": {
      "zh": "斐濟面對嚴重缺水危機",
@@ -2673,7 +2760,7 @@
      "zh": "斐濟是太平洋一個島國，現在面對嚴重缺水危機。強烈厄爾尼諾令當地很少下雨，造成乾旱，各島都缺水。乾旱天氣預計會繼續，大家要珍惜每一滴水。",
      "en": "Fiji, a Pacific island country, is suffering a serious water crisis. A strong El Niño has brought very little rain, causing drought and water shortages across the islands. The dry weather is expected to continue, so people must save every drop of water."
     },
-    "imageUrl": "images/monthly-9.jpg",
+    "imageUrl": "images/monthly-3.jpg",
     "imageCaption": {
      "zh": "斐濟乾旱下的乾土地",
      "en": "Dry land in drought-hit Fiji"
@@ -2689,25 +2776,163 @@
    {
     "section": "world",
     "headline": {
-     "zh": "太空船將會無人飛行",
-     "en": "A spaceship will fly with no people inside"
+     "zh": "南蘇丹家庭需要食物援助",
+     "en": "South Sudan families need food help"
     },
     "body": {
-     "zh": "美國太空總署說，星際客機太空船可能在1月19日飛去太空站。這次飛行無人，就是裏面沒有人。工程師會檢查它飛行是否安全，之後太空人才會使用。",
-     "en": "NASA says the Starliner spaceship may fly to the space station on 19 January. This flight is uncrewed, which means no people will be inside. Engineers will check that it flies safely before astronauts use it later."
+     "zh": "專家警告，南蘇丹三個地區到3月底可能出現饑荒。超過700萬人可能面對嚴重饑餓，超過200萬名兒童可能嚴重營養不良。世界糧食計劃署表示，預防饑荒的工作正在進行，食物援助要盡快送到家庭手中。",
+     "en": "Experts warn that famine may hit three areas of South Sudan by the end of March. More than seven million people may face severe hunger, and more than two million children may become very malnourished. The World Food Programme says work to prevent famine is under way, so food help must reach families quickly."
+    },
+    "imageUrl": "images/monthly-4.jpg",
+    "imageCaption": {
+     "zh": "資料圖片：人們在南蘇丹搬運食物援助袋。",
+     "en": "File photo: People carry bags of food aid in South Sudan."
+    },
+    "topicText": {
+     "zh": "南蘇丹家庭需要食物援助",
+     "en": "South Sudan families need food help"
+    },
+    "sourceName": "Al Jazeera",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn",
+    "date": "2026-12-22"
+   },
+   {
+    "section": "hk",
+    "headline": {
+     "zh": "小學生不要用社交媒體",
+     "en": "Primary students should not use social media"
+    },
+    "body": {
+     "zh": "衞生署說，一般不建議小學生用社交媒體，即是網上和人聊天、分享相片的平台。6至18歲小朋友用電子屏幕玩，每天要少於2小時。每天日間要去戶外最少2小時，幫助保護眼睛，預防近視。",
+     "en": "The Department of Health says primary students should generally not use social media. Children aged 6 to 18 should use screens for fun less than 2 hours a day, and spend at least 2 hours outdoors in daytime to protect their eyes."
+    },
+    "imageUrl": "images/monthly-5.jpg",
+    "imageCaption": {
+     "zh": "衞生署公布兒童使用電子屏幕健康建議（政府新聞處圖片）",
+     "en": "Health advice on children's screen use (government photo)"
+    },
+    "topicText": {
+     "zh": "小學生不要用社交媒體",
+     "en": "Primary students should not use social media"
+    },
+    "sourceName": "政府新聞網",
+    "sourceUrl": "https://www.info.gov.hk/gia/general/202612/15/P2026121500454.htm",
+    "date": "2026-12-15"
+   },
+   {
+    "section": "hk",
+    "headline": {
+     "zh": "香港進入冬季流感季節",
+     "en": "Hong Kong enters winter flu season"
+    },
+    "body": {
+     "zh": "香港已進入冬季流感季節，流感活躍程度連續四星期上升。衞生防護中心預計，未來幾星期流感會進一步上升，高水平可能持續至農曆新年。兒童和長者應盡快接種流感疫苗，大家也要保持良好衞生。",
+     "en": "Hong Kong has entered the winter flu season, and flu activity has risen for four weeks in a row. The Centre for Health Protection expects flu to rise further in the coming weeks, and high levels may last until Lunar New Year. Children and older people should get a flu vaccine soon, and everyone should keep good hygiene."
+    },
+    "imageUrl": "images/monthly-6.jpg",
+    "imageCaption": {
+     "zh": "資料圖片：衞生防護中心提醒市民預防呼吸道疾病。",
+     "en": "File photo: the Centre for Health Protection reminds people to prevent respiratory illnesses."
+    },
+    "topicText": {
+     "zh": "香港進入冬季流感季節",
+     "en": "Hong Kong enters winter flu season"
+    },
+    "sourceName": "am730",
+    "sourceUrl": "https://www.am730.com.hk/article/1070869",
+    "date": "2026-12-24"
+   },
+   {
+    "section": "world",
+    "headline": {
+     "zh": "一艘船運送700公噸援助物資到加沙",
+     "en": "A ship takes 700 tonnes of aid to Gaza"
+    },
+    "body": {
+     "zh": "塞浦路斯星期日表示，一批700公噸的新援助物資正在運往加沙。物資包括食物、藥物、醫療設備和搭建臨時住所的材料，送給當地家庭。加沙許多人因為戰爭需要幫助。塞浦路斯和其他國家正與聯合國合作，用船運送這些物資。",
+     "en": "Cyprus said on Sunday that a new shipment of 700 tonnes of aid is on its way to Gaza. It carries food, medicine, medical equipment and shelter materials for families there. Many people in Gaza need help because of the war. Cyprus and other countries are working with the United Nations to send the aid by sea."
+    },
+    "imageUrl": "images/monthly-7.webp",
+    "imageCaption": {
+     "zh": "資料圖片：海邊的援助物資。",
+     "en": "File photo: aid supplies by the sea."
+    },
+    "topicText": {
+     "zh": "一艘船運送700公噸援助物資到加沙",
+     "en": "A ship takes 700 tonnes of aid to Gaza"
+    },
+    "sourceName": "Cyprus Mail via UA.NEWS",
+    "sourceUrl": "https://ua.news/en/dovkolo-svitu/kipr-doluchivsia-do-postachannia-700-tonn-dopomogi-dlia-gazi-cyprus-mail",
+    "date": "2026-12-20"
+   },
+   {
+    "section": "hk",
+    "headline": {
+     "zh": "梁文洛首次進入飛鏢世界賽第三圈",
+     "en": "Hong Kong darts player reaches World Championship third round for first time"
+    },
+    "body": {
+     "zh": "香港選手梁文洛在英國倫敦參加世界飛鏢錦標賽。他以3比2勝出英格蘭選手活侯斯，成為第一位進入第三圈的香港選手。第三圈是剩下32位選手比賽的一輪，他也是這一輪唯一的亞洲代表。",
+     "en": "A Hong Kong player is taking part in the World Darts Championship in London, England. He beat an England player 3-2 and became the first Hong Kong player to reach the third round. The third round is when 32 players are left, and he is the only Asian player in this round."
+    },
+    "imageUrl": "images/monthly-8.jpg",
+    "imageCaption": {
+     "zh": "香港飛鏢選手梁文洛在世界錦標賽晉身第三圈。",
+     "en": "A Hong Kong darts player reaches the third round of the World Championship."
+    },
+    "topicText": {
+     "zh": "梁文洛首次進入飛鏢世界賽第三圈",
+     "en": "Hong Kong darts player reaches World Championship third round for first time"
+    },
+    "sourceName": "am730",
+    "sourceUrl": "https://www.am730.com.hk/article/1070915",
+    "date": "2026-12-24"
+   },
+   {
+    "section": "hk",
+    "headline": {
+     "zh": "學校平台eClass壞了　老師用紙點名",
+     "en": "School platform eClass breaks, teachers use paper"
+    },
+    "body": {
+     "zh": "很多學校用的電腦平台eClass被壞人入侵了，約50間學校受影響。老師暫時要用手寫名單點名，又要改用紙本通告。eClass說會努力修理，暫定這個星期五恢復正常。",
+     "en": "The eClass platform used by many schools was attacked, affecting about 50 schools. Teachers used handwritten lists for attendance and paper notices. eClass is repairing it and hopes to be back to normal this Friday."
+    },
+    "imageUrl": "images/monthly-9.jpg",
+    "imageCaption": {
+     "zh": "eClass未能正常運作的畫面",
+     "en": "eClass not working properly"
+    },
+    "topicText": {
+     "zh": "學校平台eClass壞了　老師用紙點名",
+     "en": "School platform eClass breaks, teachers use paper"
+    },
+    "sourceName": "am730",
+    "sourceUrl": "https://www.am730.com.hk/article/1069415",
+    "date": "2026-12-16"
+   },
+   {
+    "section": "world",
+    "headline": {
+     "zh": "NASA衛星27年後說再見",
+     "en": "NASA satellite says goodbye after 27 years"
+    },
+    "body": {
+     "zh": "美國太空總署的Terra衛星觀看地球差不多27年。衛星是圍繞地球飛行和拍照的機器。Terra在11月30日拍了最後一張密西西比河三角洲照片，科學家還可以用它的照片了解陸地和海洋如何改變。",
+     "en": "NASA's Terra satellite watched Earth for almost 27 years. A satellite is a machine that flies around Earth and takes pictures. Terra took its last picture of the Mississippi River Delta on 30 November, and scientists can still use its pictures to learn how land and sea change."
     },
     "imageUrl": "images/monthly-10.jpg",
     "imageCaption": {
-     "zh": "資料圖片：星際客機在地球軌道",
-     "en": "File photo: Starliner in orbit above Earth"
+     "zh": "Terra最後拍攝的海岸和密西西比河三角洲",
+     "en": "Terra's final picture of the coast and Mississippi Delta"
     },
     "topicText": {
-     "zh": "太空船將會無人飛行",
-     "en": "A spaceship will fly with no people inside"
+     "zh": "NASA衛星27年後說再見",
+     "en": "NASA satellite says goodbye after 27 years"
     },
     "sourceName": "NASA",
-    "sourceUrl": "https://www.nasa.gov/blogs/commercialcrew/2026/12/17/nasa-boeing-programs-evaluate-starliner-readiness-during-review-for-starliner-1/",
-    "date": "2026-12-18"
+    "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+    "date": "2026-12-17"
    }
   ]
  }
