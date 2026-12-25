@@ -1,6 +1,231 @@
 {
  "editions": [
   {
+   "date": "2026-12-25",
+   "stories": [
+    {
+     "section": "hk",
+     "headline": {
+      "zh": "香港太空人黎家盈將回港分享太空故事",
+      "en": "Hong Kong astronaut Lai Ka-ying to return and share her space stories"
+     },
+     "body": {
+      "zh": "黎家盈是第一位香港太空人，她在太空站住了189天，打破中國女太空人一次停留最久的紀錄。她在11月30日安全回到地球，現在身體正在恢復。她希望回到香港後走進學校和社區，向小朋友分享太空故事，也會帶來麥穗，麥穗是麥子結出種子的部分。",
+      "en": "Lai Ka-ying is Hong Kong's first astronaut. She lived on the space station for 189 days, breaking the record for the longest single stay by a Chinese woman astronaut. She returned safely to Earth on 30 November and her body is now recovering. She hopes to visit schools and the community when she returns to Hong Kong, share her space stories with children, and bring wheat ears with her. Wheat ears are the part of the wheat plant where the seeds grow."
+     },
+     "imageUrl": "images/20261225-1.jpg",
+     "imageCaption": {
+      "zh": "黎家盈出席見面會，與記者交流。",
+      "en": "Lai Ka-ying meets and talks with reporters."
+     },
+     "topicText": {
+      "zh": "香港太空人黎家盈將回港分享太空故事",
+      "en": "Hong Kong astronaut Lai Ka-ying to return and share her space stories"
+     },
+     "sourceName": "大公文匯",
+     "sourceUrl": "https://www.wenweipo.com/a/202612/24/AP6b2c6a48e4b0ab208cdd675a.html"
+    },
+    {
+     "section": "hk",
+     "headline": {
+      "zh": "寒冷天氣警告生效，星期日市區最低約9度",
+      "en": "Cold weather warning in force, Sunday morning low about 9 degrees in the city"
+     },
+     "body": {
+      "zh": "天文台在聖誕節下午4時20分發出寒冷天氣警告。星期日早上，市區最低氣溫約9度，新界和高地會更加寒冷。大家出門要穿足夠衣服，也要關心長者。",
+      "en": "The Observatory issued a cold weather warning at 4:20pm on Christmas Day. On Sunday morning, the lowest temperature in the city will be about 9 degrees, and the New Territories and high ground will be even colder. Wear enough clothes when you go out, and care for older people."
+     },
+     "imageUrl": "images/20261225-2.jpg",
+     "imageCaption": {
+      "zh": "資料圖片：本港氣溫逐步下降，新界部分地區寒冷。",
+      "en": "File photo: Temperatures in Hong Kong are gradually falling, and some parts of the New Territories are cold."
+     },
+     "topicText": {
+      "zh": "寒冷天氣警告生效，星期日市區最低約9度",
+      "en": "Cold weather warning in force, Sunday morning low about 9 degrees in the city"
+     },
+     "sourceName": "am730",
+     "sourceUrl": "https://www.am730.com.hk/article/1071039"
+    },
+    {
+     "section": "hk",
+     "headline": {
+      "zh": "破邊洲新預約安排開始，爽約半年不能再預約",
+      "en": "New booking rules for Po Pin Chau section begin; no-shows cannot book again for six months"
+     },
+     "body": {
+      "zh": "西貢破邊洲段今天開始第二階段預約安排。預約後沒有到的人，六個月內不可以再預約。不能到訪的人，要在預約時間開始前24小時取消，讓其他人使用名額。",
+      "en": "The second stage of booking arrangements for the Po Pin Chau section in Sai Kung began today. People who book but do not come cannot book again for six months. People who cannot visit must cancel 24 hours before their booking time, so others can use the place."
+     },
+     "imageUrl": "images/20261225-3.jpg",
+     "imageCaption": {
+      "zh": "遊客在破邊洲段入口排隊，工作人員核對預約。",
+      "en": "Visitors queue at the entrance to the Po Pin Chau section while staff check bookings."
+     },
+     "topicText": {
+      "zh": "破邊洲新預約安排開始，爽約半年不能再預約",
+      "en": "New booking rules for Po Pin Chau section begin; no-shows cannot book again for six months"
+     },
+     "sourceName": "RTHK",
+     "sourceUrl": "https://news.rthk.hk/rthk/ch/component/k2/1882815-20261225.htm"
+    },
+    {
+     "section": "hk",
+     "headline": {
+      "zh": "大館馬主題展覽，展出超過100件珍藏",
+      "en": "Horse-themed exhibition at Tai Kwun shows more than 100 treasures"
+     },
+     "body": {
+      "zh": "中環大館正在舉行馬主題文化展覽，展出超過100件珍藏。展品來自法國和內地，包括古畫、雕塑和傳統馬具。展覽免費開放至明年1月28日，開放時間是上午11時至晚上7時。",
+      "en": "Tai Kwun in Central is holding a horse-themed cultural exhibition with more than 100 treasures. The items come from France and the mainland, including old paintings, sculptures and traditional horse gear. The exhibition is free until 28 January next year, open from 11am to 7pm."
+     },
+     "imageUrl": "images/20261225-4.jpg",
+     "imageCaption": {
+      "zh": "展覽展出超過100件與馬有關的歷史珍藏和藝術作品。",
+      "en": "The exhibition shows more than 100 historical treasures and artworks about horses."
+     },
+     "topicText": {
+      "zh": "大館馬主題展覽，展出超過100件珍藏",
+      "en": "Horse-themed exhibition at Tai Kwun shows more than 100 treasures"
+     },
+     "sourceName": "am730",
+     "sourceUrl": "https://www.am730.com.hk/article/1070019"
+    },
+    {
+     "section": "hk",
+     "headline": {
+      "zh": "香港回收率升至35%，連續五年上升",
+      "en": "Hong Kong recycling rate rises to 35%, up for five years in a row"
+     },
+     "body": {
+      "zh": "環境保護署公布，香港的整體回收率由34%升至35%，連續五年上升。回收是把用過的紙、塑膠和廚餘分類，再變成有用的物料。大家在家中正確分類，可以減少送到堆填區的垃圾。",
+      "en": "The Environmental Protection Department says Hong Kong's overall recycling rate has risen from 34% to 35%, up for five years in a row. Recycling means sorting used paper, plastic and food waste and turning them into useful materials. Sorting correctly at home can reduce rubbish sent to landfills."
+     },
+     "imageUrl": "images/20261225-5.jpg",
+     "imageCaption": {
+      "zh": "香港都市固體廢物處置總量約377萬公噸。",
+      "en": "Hong Kong disposed of about 3.77 million tonnes of municipal solid waste in total."
+     },
+     "topicText": {
+      "zh": "香港回收率升至35%，連續五年上升",
+      "en": "Hong Kong recycling rate rises to 35%, up for five years in a row"
+     },
+     "sourceName": "am730",
+     "sourceUrl": "https://www.am730.com.hk/article/1070647"
+    },
+    {
+     "section": "hk",
+     "headline": {
+      "zh": "靈實禮拜堂65年，獲評三級歷史建築",
+      "en": "Haven of Hope chapel is 65 years old and graded a historic building"
+     },
+     "body": {
+      "zh": "將軍澳靈實禮拜堂在1961年落成，今年已經65年，並在今年9月獲評為三級歷史建築。禮拜堂有中式飛簷，也有西式屋頂，外牆十字架每晚6時30分亮燈。每逢平安夜，工作人員和義工會手持燭台走進病房唱詩歌，陪伴病人。",
+      "en": "The Haven of Hope chapel in Tseung Kwan O was built in 1961, so it is 65 years old this year, and in September it was graded a Grade 3 historic building. The chapel has Chinese-style flying eaves and a Western-style roof, and the cross on its outside wall lights up at 6:30pm every night. Every Christmas Eve, staff and volunteers carry candle holders into the wards and sing hymns to keep patients company."
+     },
+     "imageUrl": "images/20261225-6.jpg",
+     "imageCaption": {
+      "zh": "靈實禮拜堂的建築採用傳統中式飛簷。",
+      "en": "The Haven of Hope chapel has traditional Chinese-style flying eaves."
+     },
+     "topicText": {
+      "zh": "靈實禮拜堂65年，獲評三級歷史建築",
+      "en": "Haven of Hope chapel is 65 years old and graded a historic building"
+     },
+     "sourceName": "am730",
+     "sourceUrl": "https://www.am730.com.hk/article/1070889"
+    },
+    {
+     "section": "hk",
+     "headline": {
+      "zh": "聖誕節很多人出門，口岸和高鐵站很繁忙",
+      "en": "Many people travel on Christmas Day; border crossings and high-speed rail station are busy"
+     },
+     "body": {
+      "zh": "聖誕節長假期開始，截至下午4時，香港出入境人次接近82萬。超過60萬人次離開香港，最多人使用羅湖口岸。西九龍高鐵站也有很多人，家人出門旅行要預留更多時間。",
+      "en": "As the Christmas long holiday began, by 4pm nearly 820,000 people had crossed Hong Kong's borders in and out. More than 600,000 people left Hong Kong, with most using Lo Wu control point. West Kowloon high-speed rail station was also very busy, so families travelling should allow more time."
+     },
+     "imageUrl": "images/20261225-7.jpg",
+     "imageCaption": {
+      "zh": "深圳灣口岸有很多旅客排隊。",
+      "en": "Many travellers queue at Shenzhen Bay control point."
+     },
+     "topicText": {
+      "zh": "聖誕節很多人出門，口岸和高鐵站很繁忙",
+      "en": "Many people travel on Christmas Day; border crossings and high-speed rail station are busy"
+     },
+     "sourceName": "am730",
+     "sourceUrl": "https://www.am730.com.hk/article/1071049"
+    },
+    {
+     "section": "world",
+     "headline": {
+      "zh": "俄羅斯和烏克蘭在聖誕節暫停打仗",
+      "en": "Russia and Ukraine pause fighting for Christmas"
+     },
+     "body": {
+      "zh": "俄羅斯派士兵進入烏克蘭，想奪取它的土地，烏克蘭保衞家園的戰爭已經接近五年。聖誕節期間，兩個國家同意暫停打仗48小時，讓士兵休息和吃聖誕餐。烏克蘭希望暫停可以更久，很多人也希望家人可以再次和平地聚在一起。",
+      "en": "Russia sent soldiers into Ukraine to take its land, and Ukraine has been defending its home in a war for nearly five years. For Christmas, the two countries agreed to pause fighting for 48 hours, so soldiers could rest and eat a Christmas meal. Ukraine hopes the pause can last longer, and many people hope families can be together again in peace."
+     },
+     "imageUrl": "images/20261225-8.png",
+     "imageCaption": {
+      "zh": "烏克蘭士兵平靜地一起吃平安夜晚餐。",
+      "en": "Ukrainian servicemen share a Christmas Eve dinner in peace."
+     },
+     "topicText": {
+      "zh": "俄羅斯和烏克蘭在聖誕節暫停打仗",
+      "en": "Russia and Ukraine pause fighting for Christmas"
+     },
+     "sourceName": "BBC",
+     "sourceUrl": "https://www.bbc.com/news/articles/c6eww2r589vzo"
+    },
+    {
+     "section": "world",
+     "headline": {
+      "zh": "蘇丹希望保護660萬名兒童，預防小兒麻痺症",
+      "en": "Sudan aims to protect 6.6 million children from polio"
+     },
+     "body": {
+      "zh": "蘇丹的衞生工作人員希望為約660萬名五歲以下兒童接種小兒麻痺症疫苗。小兒麻痺症是一種嚴重疾病，可以令兒童難以走路。新一輪疫苗接種涵蓋蘇丹12個州。",
+      "en": "Health workers in Sudan aim to reach about 6.6 million children under five with polio vaccine. Polio is a serious illness that can make it hard for a child to walk. The new vaccine round covers 12 states in Sudan."
+     },
+     "imageUrl": "images/20261225-9.jpg",
+     "imageCaption": {
+      "zh": "一名衞生工作人員在蘇丹為嬰兒滴口服疫苗。",
+      "en": "A health worker gives oral vaccine to a baby in Sudan."
+     },
+     "topicText": {
+      "zh": "蘇丹希望保護660萬名兒童，預防小兒麻痺症",
+      "en": "Sudan aims to protect 6.6 million children from polio"
+     },
+     "sourceName": "UN",
+     "sourceUrl": "https://news.un.org/en/story/2026/12/1169070"
+    },
+    {
+     "section": "world",
+     "headline": {
+      "zh": "教宗說要好好使用新科技",
+      "en": "Pope Leo says use new technology in a good way"
+     },
+     "body": {
+      "zh": "教宗在聖誕節訊息中，提醒人們留意人工智能。人工智能，即是AI，是一種可以學習和回答問題的電腦科技。他說世界需要一個警醒的提醒，讓人們以好的方式使用新科技。",
+      "en": "Pope Leo used his Christmas Day message to warn people about artificial intelligence. Artificial intelligence, or AI, is computer technology that can learn and answer questions. He said the world needs a wake-up call, so people use new technology in a good way."
+     },
+     "imageUrl": "images/20261225-10.jpg",
+     "imageCaption": {
+      "zh": "教宗在聖伯多祿大殿的露台揮手。",
+      "en": "Pope Leo waves from the balcony of St Peter's Basilica."
+     },
+     "topicText": {
+      "zh": "教宗說要好好使用新科技",
+      "en": "Pope Leo says use new technology in a good way"
+     },
+     "sourceName": "CNN",
+     "sourceUrl": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl?cid=external-feeds_iluminar_meta"
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "stories": [
     {
@@ -2751,6 +2976,29 @@
     "date": "2026-12-20"
    },
    {
+    "section": "hk",
+    "headline": {
+     "zh": "梁文洛首次進入飛鏢世界賽第三圈",
+     "en": "Hong Kong darts player reaches World Championship third round for first time"
+    },
+    "body": {
+     "zh": "香港選手梁文洛在英國倫敦參加世界飛鏢錦標賽。他以3比2勝出英格蘭選手活侯斯，成為第一位進入第三圈的香港選手。第三圈是剩下32位選手比賽的一輪，他也是這一輪唯一的亞洲代表。",
+     "en": "A Hong Kong player is taking part in the World Darts Championship in London, England. He beat an England player 3-2 and became the first Hong Kong player to reach the third round. The third round is when 32 players are left, and he is the only Asian player in this round."
+    },
+    "imageUrl": "images/monthly-3.jpg",
+    "imageCaption": {
+     "zh": "香港飛鏢選手梁文洛在世界錦標賽晉身第三圈。",
+     "en": "A Hong Kong darts player reaches the third round of the World Championship."
+    },
+    "topicText": {
+     "zh": "梁文洛首次進入飛鏢世界賽第三圈",
+     "en": "Hong Kong darts player reaches World Championship third round for first time"
+    },
+    "sourceName": "am730",
+    "sourceUrl": "https://www.am730.com.hk/article/1070915",
+    "date": "2026-12-24"
+   },
+   {
     "section": "world",
     "headline": {
      "zh": "斐濟面對嚴重缺水危機",
@@ -2760,7 +3008,7 @@
      "zh": "斐濟是太平洋一個島國，現在面對嚴重缺水危機。強烈厄爾尼諾令當地很少下雨，造成乾旱，各島都缺水。乾旱天氣預計會繼續，大家要珍惜每一滴水。",
      "en": "Fiji, a Pacific island country, is suffering a serious water crisis. A strong El Niño has brought very little rain, causing drought and water shortages across the islands. The dry weather is expected to continue, so people must save every drop of water."
     },
-    "imageUrl": "images/monthly-3.jpg",
+    "imageUrl": "images/monthly-4.jpg",
     "imageCaption": {
      "zh": "斐濟乾旱下的乾土地",
      "en": "Dry land in drought-hit Fiji"
@@ -2772,29 +3020,6 @@
     "sourceName": "CNN",
     "sourceUrl": "https://www.cnn.com/2026/12/16/climate/fiji-water-el-nino-drought-crisis?cid=external-feeds_iluminar_meta",
     "date": "2026-12-19"
-   },
-   {
-    "section": "world",
-    "headline": {
-     "zh": "南蘇丹家庭需要食物援助",
-     "en": "South Sudan families need food help"
-    },
-    "body": {
-     "zh": "專家警告，南蘇丹三個地區到3月底可能出現饑荒。超過700萬人可能面對嚴重饑餓，超過200萬名兒童可能嚴重營養不良。世界糧食計劃署表示，預防饑荒的工作正在進行，食物援助要盡快送到家庭手中。",
-     "en": "Experts warn that famine may hit three areas of South Sudan by the end of March. More than seven million people may face severe hunger, and more than two million children may become very malnourished. The World Food Programme says work to prevent famine is under way, so food help must reach families quickly."
-    },
-    "imageUrl": "images/monthly-4.jpg",
-    "imageCaption": {
-     "zh": "資料圖片：人們在南蘇丹搬運食物援助袋。",
-     "en": "File photo: People carry bags of food aid in South Sudan."
-    },
-    "topicText": {
-     "zh": "南蘇丹家庭需要食物援助",
-     "en": "South Sudan families need food help"
-    },
-    "sourceName": "Al Jazeera",
-    "sourceUrl": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn",
-    "date": "2026-12-22"
    },
    {
     "section": "hk",
@@ -2820,6 +3045,52 @@
     "date": "2026-12-15"
    },
    {
+    "section": "world",
+    "headline": {
+     "zh": "俄羅斯和烏克蘭在聖誕節暫停打仗",
+     "en": "Russia and Ukraine pause fighting for Christmas"
+    },
+    "body": {
+     "zh": "俄羅斯派士兵進入烏克蘭，想奪取它的土地，烏克蘭保衞家園的戰爭已經接近五年。聖誕節期間，兩個國家同意暫停打仗48小時，讓士兵休息和吃聖誕餐。烏克蘭希望暫停可以更久，很多人也希望家人可以再次和平地聚在一起。",
+     "en": "Russia sent soldiers into Ukraine to take its land, and Ukraine has been defending its home in a war for nearly five years. For Christmas, the two countries agreed to pause fighting for 48 hours, so soldiers could rest and eat a Christmas meal. Ukraine hopes the pause can last longer, and many people hope families can be together again in peace."
+    },
+    "imageUrl": "images/monthly-6.png",
+    "imageCaption": {
+     "zh": "烏克蘭士兵平靜地一起吃平安夜晚餐。",
+     "en": "Ukrainian servicemen share a Christmas Eve dinner in peace."
+    },
+    "topicText": {
+     "zh": "俄羅斯和烏克蘭在聖誕節暫停打仗",
+     "en": "Russia and Ukraine pause fighting for Christmas"
+    },
+    "sourceName": "BBC",
+    "sourceUrl": "https://www.bbc.com/news/articles/c6eww2r589vzo",
+    "date": "2026-12-25"
+   },
+   {
+    "section": "world",
+    "headline": {
+     "zh": "南蘇丹家庭需要食物援助",
+     "en": "South Sudan families need food help"
+    },
+    "body": {
+     "zh": "專家警告，南蘇丹三個地區到3月底可能出現饑荒。超過700萬人可能面對嚴重饑餓，超過200萬名兒童可能嚴重營養不良。世界糧食計劃署表示，預防饑荒的工作正在進行，食物援助要盡快送到家庭手中。",
+     "en": "Experts warn that famine may hit three areas of South Sudan by the end of March. More than seven million people may face severe hunger, and more than two million children may become very malnourished. The World Food Programme says work to prevent famine is under way, so food help must reach families quickly."
+    },
+    "imageUrl": "images/monthly-7.jpg",
+    "imageCaption": {
+     "zh": "資料圖片：人們在南蘇丹搬運食物援助袋。",
+     "en": "File photo: People carry bags of food aid in South Sudan."
+    },
+    "topicText": {
+     "zh": "南蘇丹家庭需要食物援助",
+     "en": "South Sudan families need food help"
+    },
+    "sourceName": "Al Jazeera",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn",
+    "date": "2026-12-22"
+   },
+   {
     "section": "hk",
     "headline": {
      "zh": "香港進入冬季流感季節",
@@ -2829,7 +3100,7 @@
      "zh": "香港已進入冬季流感季節，流感活躍程度連續四星期上升。衞生防護中心預計，未來幾星期流感會進一步上升，高水平可能持續至農曆新年。兒童和長者應盡快接種流感疫苗，大家也要保持良好衞生。",
      "en": "Hong Kong has entered the winter flu season, and flu activity has risen for four weeks in a row. The Centre for Health Protection expects flu to rise further in the coming weeks, and high levels may last until Lunar New Year. Children and older people should get a flu vaccine soon, and everyone should keep good hygiene."
     },
-    "imageUrl": "images/monthly-6.jpg",
+    "imageUrl": "images/monthly-8.jpg",
     "imageCaption": {
      "zh": "資料圖片：衞生防護中心提醒市民預防呼吸道疾病。",
      "en": "File photo: the Centre for Health Protection reminds people to prevent respiratory illnesses."
@@ -2840,52 +3111,6 @@
     },
     "sourceName": "am730",
     "sourceUrl": "https://www.am730.com.hk/article/1070869",
-    "date": "2026-12-24"
-   },
-   {
-    "section": "world",
-    "headline": {
-     "zh": "一艘船運送700公噸援助物資到加沙",
-     "en": "A ship takes 700 tonnes of aid to Gaza"
-    },
-    "body": {
-     "zh": "塞浦路斯星期日表示，一批700公噸的新援助物資正在運往加沙。物資包括食物、藥物、醫療設備和搭建臨時住所的材料，送給當地家庭。加沙許多人因為戰爭需要幫助。塞浦路斯和其他國家正與聯合國合作，用船運送這些物資。",
-     "en": "Cyprus said on Sunday that a new shipment of 700 tonnes of aid is on its way to Gaza. It carries food, medicine, medical equipment and shelter materials for families there. Many people in Gaza need help because of the war. Cyprus and other countries are working with the United Nations to send the aid by sea."
-    },
-    "imageUrl": "images/monthly-7.webp",
-    "imageCaption": {
-     "zh": "資料圖片：海邊的援助物資。",
-     "en": "File photo: aid supplies by the sea."
-    },
-    "topicText": {
-     "zh": "一艘船運送700公噸援助物資到加沙",
-     "en": "A ship takes 700 tonnes of aid to Gaza"
-    },
-    "sourceName": "Cyprus Mail via UA.NEWS",
-    "sourceUrl": "https://ua.news/en/dovkolo-svitu/kipr-doluchivsia-do-postachannia-700-tonn-dopomogi-dlia-gazi-cyprus-mail",
-    "date": "2026-12-20"
-   },
-   {
-    "section": "hk",
-    "headline": {
-     "zh": "梁文洛首次進入飛鏢世界賽第三圈",
-     "en": "Hong Kong darts player reaches World Championship third round for first time"
-    },
-    "body": {
-     "zh": "香港選手梁文洛在英國倫敦參加世界飛鏢錦標賽。他以3比2勝出英格蘭選手活侯斯，成為第一位進入第三圈的香港選手。第三圈是剩下32位選手比賽的一輪，他也是這一輪唯一的亞洲代表。",
-     "en": "A Hong Kong player is taking part in the World Darts Championship in London, England. He beat an England player 3-2 and became the first Hong Kong player to reach the third round. The third round is when 32 players are left, and he is the only Asian player in this round."
-    },
-    "imageUrl": "images/monthly-8.jpg",
-    "imageCaption": {
-     "zh": "香港飛鏢選手梁文洛在世界錦標賽晉身第三圈。",
-     "en": "A Hong Kong darts player reaches the third round of the World Championship."
-    },
-    "topicText": {
-     "zh": "梁文洛首次進入飛鏢世界賽第三圈",
-     "en": "Hong Kong darts player reaches World Championship third round for first time"
-    },
-    "sourceName": "am730",
-    "sourceUrl": "https://www.am730.com.hk/article/1070915",
     "date": "2026-12-24"
    },
    {
@@ -2912,27 +3137,27 @@
     "date": "2026-12-16"
    },
    {
-    "section": "world",
+    "section": "hk",
     "headline": {
-     "zh": "NASA衛星27年後說再見",
-     "en": "NASA satellite says goodbye after 27 years"
+     "zh": "香港今晨九點五度，再破入冬紀錄",
+     "en": "Hong Kong was 9.5 degrees this morning, a new winter record"
     },
     "body": {
-     "zh": "美國太空總署的Terra衛星觀看地球差不多27年。衛星是圍繞地球飛行和拍照的機器。Terra在11月30日拍了最後一張密西西比河三角洲照片，科學家還可以用它的照片了解陸地和海洋如何改變。",
-     "en": "NASA's Terra satellite watched Earth for almost 27 years. A satellite is a machine that flies around Earth and takes pictures. Terra took its last picture of the Mississippi River Delta on 30 November, and scientists can still use its pictures to learn how land and sea change."
+     "zh": "寒冷天氣警告正在生效，天文台今晨錄得九點五度，是入冬以來最低紀錄，突破昨天紀錄。新界部分地區只有7度或以下，早上天氣寒冷。大家外出要穿足夠衣服保暖，也要關心家中長者。",
+     "en": "A cold weather warning is in force. The Observatory recorded 9.5 degrees this morning, the lowest so far this winter, breaking yesterday's record. Some parts of the New Territories were only 7 degrees or below, and the morning was cold. Wear enough warm clothes when going out, and take care of older family members."
     },
     "imageUrl": "images/monthly-10.jpg",
     "imageCaption": {
-     "zh": "Terra最後拍攝的海岸和密西西比河三角洲",
-     "en": "Terra's final picture of the coast and Mississippi Delta"
+     "zh": "市民在寒冷天氣穿上厚衣服外出",
+     "en": "People wear thick clothes to go out in the cold weather"
     },
     "topicText": {
-     "zh": "NASA衛星27年後說再見",
-     "en": "NASA satellite says goodbye after 27 years"
+     "zh": "香港今晨九點五度，再破入冬紀錄",
+     "en": "Hong Kong was 9.5 degrees this morning, a new winter record"
     },
-    "sourceName": "NASA",
-    "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-    "date": "2026-12-17"
+    "sourceName": "am730",
+    "sourceUrl": "https://www.am730.com.hk/article/1070271",
+    "date": "2026-12-21"
    }
   ]
  }
